@@ -1,6 +1,36 @@
 {
   "quotes": [
     {
+      "text": "What lies behind us and what lies before us are tiny matters compared to what lies within us.",
+      "author": "Ralph Waldo Emerson",
+      "date": "2026-11-28",
+      "inactive": false
+    },
+    {
+      "text": "Tell me, what is it you plan to do with your one wild and precious life?",
+      "author": "Mary Oliver",
+      "date": "2026-11-28",
+      "inactive": false
+    },
+    {
+      "text": "Perfection is achieved, not when there is nothing more to add, but when there is nothing left to take away.",
+      "author": "Antoine de Saint-Exupéry",
+      "date": "2026-11-28",
+      "inactive": false
+    },
+    {
+      "text": "Between stimulus and response there is a space. In that space is our power to choose our response. In our response lies our growth and our freedom.",
+      "author": "Viktor Frankl",
+      "date": "2026-11-28",
+      "inactive": false
+    },
+    {
+      "text": "A winner is a dreamer who never gives up.",
+      "author": "Nelson Mandela",
+      "date": "2026-11-28",
+      "inactive": false
+    },
+    {
       "text": "Faith does not eliminate questions. But faith knows where to take them.",
       "author": "Elisabeth Elliot",
       "date": "2026-11-27",
@@ -467,38 +497,6 @@
       "author": "James Clear",
       "date": "2026-11-12",
       "inactive": false
-    },
-    {
-      "text": "When we long for life without difficulties, remember that oaks grow strong in contrary winds and diamonds are made under pressure.",
-      "author": "Peter Marshall",
-      "date": "2026-11-12",
-      "inactive": false
-    },
-    {
-      "text": "They that wait upon the Lord shall renew their strength; they shall mount up with wings as eagles.",
-      "author": "Isaiah",
-      "date": "2026-11-12",
-      "inactive": false
-    },
-    {
-      "text": "Never wound a snake; kill it.",
-      "author": "Harriet Tubman",
-      "date": "2026-11-12",
-      "inactive": false
-    },
-    {
-      "text": "Science is not only compatible with spirituality; it is a profound source of spirituality.",
-      "author": "Carl Sagan",
-      "date": "2026-11-12",
-      "inactive": false,
-      "communitySubmission": true
-    },
-    {
-      "text": "As life brings moments that feel too heavy to bear, place your trust in Christ. The burden may remain, but through the Atonement, it no longer rests on you alone.",
-      "author": "Natalie LeBaron",
-      "date": "2026-11-11",
-      "inactive": false,
-      "communitySubmission": true
     },
     {
       "text": "To be happy takes daily practice and daily gratitude.",
@@ -1205,13 +1203,6 @@
       "deactivatedDate": "2026-10-03"
     },
     {
-      "text": "Between stimulus and response there is a space. In that space is our power to choose our response. In our response lies our growth and our freedom.",
-      "author": "Viktor Frankl",
-      "date": "2026-09-18",
-      "inactive": true,
-      "deactivatedDate": "2026-10-04"
-    },
-    {
       "text": "Dwell on the beauty of life. Watch the stars, and see yourself running with them.",
       "author": "Marcus Aurelius",
       "date": "2026-09-18",
@@ -1327,13 +1318,6 @@
     {
       "text": "The purpose of our lives is to be happy.",
       "author": "Dalai Lama",
-      "date": "2026-09-26",
-      "inactive": true,
-      "deactivatedDate": "2026-10-12"
-    },
-    {
-      "text": "What lies behind us and what lies before us are tiny matters compared to what lies within us.",
-      "author": "Ralph Waldo Emerson",
       "date": "2026-09-26",
       "inactive": true,
       "deactivatedDate": "2026-10-12"
@@ -1641,13 +1625,6 @@
       "deactivatedDate": "2026-10-30"
     },
     {
-      "text": "Perfection is achieved, not when there is nothing more to add, but when there is nothing left to take away.",
-      "author": "Antoine de Saint-Exupéry",
-      "date": "2026-10-14",
-      "inactive": true,
-      "deactivatedDate": "2026-10-30"
-    },
-    {
       "text": "Wherever you are… Be there. \nThis saying has been said in different ways, but this particular way has my personal touch on it. \nI had a plack made  for each one of my kids so that they know how important it is to be focused and in the moment.",
       "author": "Steve LeBaron",
       "date": "2026-10-13",
@@ -1708,13 +1685,6 @@
     {
       "text": "The best preparation for tomorrow is doing your best today.",
       "author": "H. Jackson Brown Jr.",
-      "date": "2026-10-16",
-      "inactive": true,
-      "deactivatedDate": "2026-11-01"
-    },
-    {
-      "text": "A winner is a dreamer who never gives up.",
-      "author": "Nelson Mandela",
       "date": "2026-10-16",
       "inactive": true,
       "deactivatedDate": "2026-11-01"
@@ -1914,13 +1884,6 @@
     {
       "text": "We may encounter many defeats but we must not be defeated.",
       "author": "Maya Angelou",
-      "date": "2026-10-24",
-      "inactive": true,
-      "deactivatedDate": "2026-11-09"
-    },
-    {
-      "text": "Tell me, what is it you plan to do with your one wild and precious life?",
-      "author": "Mary Oliver",
       "date": "2026-10-24",
       "inactive": true,
       "deactivatedDate": "2026-11-09"
@@ -2446,9 +2409,46 @@
       "date": "2026-11-10",
       "inactive": true,
       "deactivatedDate": "2026-11-27"
+    },
+    {
+      "text": "When we long for life without difficulties, remember that oaks grow strong in contrary winds and diamonds are made under pressure.",
+      "author": "Peter Marshall",
+      "date": "2026-11-12",
+      "inactive": true,
+      "deactivatedDate": "2026-11-28"
+    },
+    {
+      "text": "They that wait upon the Lord shall renew their strength; they shall mount up with wings as eagles.",
+      "author": "Isaiah",
+      "date": "2026-11-12",
+      "inactive": true,
+      "deactivatedDate": "2026-11-28"
+    },
+    {
+      "text": "Never wound a snake; kill it.",
+      "author": "Harriet Tubman",
+      "date": "2026-11-12",
+      "inactive": true,
+      "deactivatedDate": "2026-11-28"
+    },
+    {
+      "text": "Science is not only compatible with spirituality; it is a profound source of spirituality.",
+      "author": "Carl Sagan",
+      "date": "2026-11-12",
+      "inactive": true,
+      "communitySubmission": true,
+      "deactivatedDate": "2026-11-28"
+    },
+    {
+      "text": "As life brings moments that feel too heavy to bear, place your trust in Christ. The burden may remain, but through the Atonement, it no longer rests on you alone.",
+      "author": "Natalie LeBaron",
+      "date": "2026-11-11",
+      "inactive": true,
+      "communitySubmission": true,
+      "deactivatedDate": "2026-11-28"
     }
   ],
-  "lastRotation": "2026-11-27",
+  "lastRotation": "2026-11-28",
   "totalQuotes": 356,
   "activeQuotes": 81,
   "inactiveQuotes": 275
