@@ -1,6 +1,36 @@
 {
   "quotes": [
     {
+      "text": "Act as if what you do makes a difference. It does.",
+      "author": "William James",
+      "date": "2026-11-30",
+      "inactive": false
+    },
+    {
+      "text": "Sometimes we're tested not to show our weaknesses, but to discover our strengths.",
+      "author": "Rafiki, The Lion King",
+      "date": "2026-11-30",
+      "inactive": false
+    },
+    {
+      "text": "Success is liking yourself, liking what you do, and liking how you do it.",
+      "author": "Maya Angelou",
+      "date": "2026-11-30",
+      "inactive": false
+    },
+    {
+      "text": "Nearly all men can stand adversity, but if you want to test a man's character, give him power.",
+      "author": "Abraham Lincoln",
+      "date": "2026-11-30",
+      "inactive": false
+    },
+    {
+      "text": "It is not our abilities that show what we truly are. It is our choices.",
+      "author": "J.K. Rowling",
+      "date": "2026-11-30",
+      "inactive": false
+    },
+    {
       "text": "Humanity must seek what is NOT simple and obvious using the simple and obvious.",
       "author": "Musonius Rufus",
       "date": "2026-11-29",
@@ -465,38 +495,6 @@
       "inactive": false
     },
     {
-      "text": "Three things cannot be long hidden: the sun, the moon, and the truth.",
-      "author": "Buddha",
-      "date": "2026-11-14",
-      "inactive": false
-    },
-    {
-      "text": "Grasshopper: if you want control you must let go of control",
-      "author": "Kung fu",
-      "date": "2026-11-14",
-      "inactive": false,
-      "communitySubmission": true
-    },
-    {
-      "text": "Good inspiration is based on good information.",
-      "author": "Russell M. Nelson",
-      "date": "2026-11-14",
-      "inactive": false
-    },
-    {
-      "text": "It is during our darkest moments that we must focus to see the light.",
-      "author": "Aristotle",
-      "date": "2026-11-14",
-      "inactive": false
-    },
-    {
-      "text": "Patience is the companion of wisdom.",
-      "author": "St. Augustine of Hippo",
-      "date": "2026-11-13",
-      "inactive": false,
-      "communitySubmission": true
-    },
-    {
       "text": "To be happy takes daily practice and daily gratitude.",
       "author": "Anonymous Reader",
       "date": "2026-04-17",
@@ -546,13 +544,6 @@
       "date": "2026-06-26",
       "inactive": true,
       "deactivatedDate": "2026-07-10"
-    },
-    {
-      "text": "Act as if what you do makes a difference. It does.",
-      "author": "William James",
-      "date": "2026-06-26",
-      "inactive": true,
-      "deactivatedDate": "2026-07-11"
     },
     {
       "text": "Every great dream begins with a dreamer.",
@@ -785,13 +776,6 @@
       "deactivatedDate": "2026-08-26"
     },
     {
-      "text": "It is not our abilities that show what we truly are. It is our choices.",
-      "author": "J.K. Rowling",
-      "date": "2026-08-10",
-      "inactive": true,
-      "deactivatedDate": "2026-08-26"
-    },
-    {
       "text": "Do what you can, with what you have, where you are.",
       "author": "Theodore Roosevelt",
       "date": "2026-08-12",
@@ -829,13 +813,6 @@
     {
       "text": "I wish it need not have happened in my time, said Frodo. So do I, said Gandalf, and so do all who live to see such times. But that is not for them to decide. All we have to decide is what to do with the time that is given us.",
       "author": "J.R.R. Tolkien",
-      "date": "2026-08-14",
-      "inactive": true,
-      "deactivatedDate": "2026-08-30"
-    },
-    {
-      "text": "Nearly all men can stand adversity, but if you want to test a man's character, give him power.",
-      "author": "Abraham Lincoln",
       "date": "2026-08-14",
       "inactive": true,
       "deactivatedDate": "2026-08-30"
@@ -1210,13 +1187,6 @@
     {
       "text": "Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you.",
       "author": "Jesus Christ",
-      "date": "2026-09-19",
-      "inactive": true,
-      "deactivatedDate": "2026-10-05"
-    },
-    {
-      "text": "Success is liking yourself, liking what you do, and liking how you do it.",
-      "author": "Maya Angelou",
       "date": "2026-09-19",
       "inactive": true,
       "deactivatedDate": "2026-10-05"
@@ -2346,13 +2316,6 @@
       "deactivatedDate": "2026-11-27"
     },
     {
-      "text": "Sometimes we're tested not to show our weaknesses, but to discover our strengths.",
-      "author": "Rafiki, The Lion King",
-      "date": "2026-11-11",
-      "inactive": true,
-      "deactivatedDate": "2026-11-27"
-    },
-    {
       "text": "Why fit in when you were born to stand out?",
       "author": "Dr. Seuss",
       "date": "2026-11-11",
@@ -2446,9 +2409,46 @@
       "date": "2026-11-12",
       "inactive": true,
       "deactivatedDate": "2026-11-29"
+    },
+    {
+      "text": "Three things cannot be long hidden: the sun, the moon, and the truth.",
+      "author": "Buddha",
+      "date": "2026-11-14",
+      "inactive": true,
+      "deactivatedDate": "2026-11-30"
+    },
+    {
+      "text": "Grasshopper: if you want control you must let go of control",
+      "author": "Kung fu",
+      "date": "2026-11-14",
+      "inactive": true,
+      "communitySubmission": true,
+      "deactivatedDate": "2026-11-30"
+    },
+    {
+      "text": "Good inspiration is based on good information.",
+      "author": "Russell M. Nelson",
+      "date": "2026-11-14",
+      "inactive": true,
+      "deactivatedDate": "2026-11-30"
+    },
+    {
+      "text": "It is during our darkest moments that we must focus to see the light.",
+      "author": "Aristotle",
+      "date": "2026-11-14",
+      "inactive": true,
+      "deactivatedDate": "2026-11-30"
+    },
+    {
+      "text": "Patience is the companion of wisdom.",
+      "author": "St. Augustine of Hippo",
+      "date": "2026-11-13",
+      "inactive": true,
+      "communitySubmission": true,
+      "deactivatedDate": "2026-11-30"
     }
   ],
-  "lastRotation": "2026-11-29",
+  "lastRotation": "2026-11-30",
   "totalQuotes": 356,
   "activeQuotes": 81,
   "inactiveQuotes": 275
