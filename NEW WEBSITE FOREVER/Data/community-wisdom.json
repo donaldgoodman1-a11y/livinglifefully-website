@@ -1,6 +1,39 @@
 {
   "quotes": [
     {
+      "text": "Greater the persons' stature, the more one has to make sure to humble themselves.\nRashi, Berachos 34b",
+      "author": "Rashi, Berachos 34b",
+      "date": "2026-12-01",
+      "inactive": false,
+      "communitySubmission": true
+    },
+    {
+      "text": "Our greatest glory is not in never falling, but in rising every time we fall.",
+      "author": "Confucius",
+      "date": "2026-12-01",
+      "inactive": false
+    },
+    {
+      "text": "An artist never works under ideal conditions. If they existed, his work wouldn’t exist, for the artist doesn’t live in a vacuum. Some sort of pressure must exist.",
+      "author": "Andre Tarkovsky",
+      "date": "2026-12-01",
+      "inactive": false,
+      "communitySubmission": true
+    },
+    {
+      "text": "Get up every day and try a little harder than the day before.",
+      "author": "Emeril Lagassi",
+      "date": "2026-12-01",
+      "inactive": false,
+      "communitySubmission": true
+    },
+    {
+      "text": "You must do the things you think you cannot do.",
+      "author": "Eleanor Roosevelt",
+      "date": "2026-12-01",
+      "inactive": false
+    },
+    {
       "text": "Act as if what you do makes a difference. It does.",
       "author": "William James",
       "date": "2026-11-30",
@@ -464,37 +497,6 @@
       "inactive": false
     },
     {
-      "text": "The past is behind, learn from it. The future is ahead, prepare for it. The present is here, live it.",
-      "author": "Thomas S. Monson",
-      "date": "2026-11-15",
-      "inactive": false
-    },
-    {
-      "text": "Let your light so shine before men.",
-      "author": "Jesus Christ",
-      "date": "2026-11-15",
-      "inactive": false
-    },
-    {
-      "text": "Better to get on the bike and fall then never to get on the bike at all.",
-      "author": "Dr Goodman",
-      "date": "2026-11-15",
-      "inactive": false
-    },
-    {
-      "text": "A successful marriage requires falling in love many times, always with the same person.",
-      "author": "Mignon McLaughlin",
-      "date": "2026-11-15",
-      "inactive": false,
-      "communitySubmission": true
-    },
-    {
-      "text": "Lift where you stand.",
-      "author": "Dieter F. Uchtdorf",
-      "date": "2026-11-14",
-      "inactive": false
-    },
-    {
       "text": "To be happy takes daily practice and daily gratitude.",
       "author": "Anonymous Reader",
       "date": "2026-04-17",
@@ -751,22 +753,6 @@
       "date": "2026-08-08",
       "inactive": true,
       "deactivatedDate": "2026-08-24"
-    },
-    {
-      "text": "Get up every day and try a little harder than the day before.",
-      "author": "Emeril Lagassi",
-      "date": "2026-08-08",
-      "inactive": true,
-      "communitySubmission": true,
-      "deactivatedDate": "2026-08-24"
-    },
-    {
-      "text": "An artist never works under ideal conditions. If they existed, his work wouldn’t exist, for the artist doesn’t live in a vacuum. Some sort of pressure must exist.",
-      "author": "Andre Tarkovsky",
-      "date": "2026-08-09",
-      "inactive": true,
-      "communitySubmission": true,
-      "deactivatedDate": "2026-08-25"
     },
     {
       "text": "Experience is what you get when you didn't get what you wanted.",
@@ -1410,13 +1396,6 @@
       "deactivatedDate": "2026-10-20"
     },
     {
-      "text": "Our greatest glory is not in never falling, but in rising every time we fall.",
-      "author": "Confucius",
-      "date": "2026-10-04",
-      "inactive": true,
-      "deactivatedDate": "2026-10-20"
-    },
-    {
       "text": "Faith in Jesus Christ is the first principle of the gospel for a reason.",
       "author": "Henry B. Eyring",
       "date": "2026-10-03",
@@ -1450,13 +1429,6 @@
       "date": "2026-10-05",
       "inactive": true,
       "deactivatedDate": "2026-10-22"
-    },
-    {
-      "text": "You must do the things you think you cannot do.",
-      "author": "Eleanor Roosevelt",
-      "date": "2026-10-07",
-      "inactive": true,
-      "deactivatedDate": "2026-10-23"
     },
     {
       "text": "If you accomplish something good with hard work, the labor passes quickly, but the good endures; if you do something shameful in pursuit of pleasure, the pleasure passes quickly, but the shame endures.",
@@ -1761,14 +1733,6 @@
       "author": "Thich Nhat Hanh",
       "date": "2026-10-21",
       "inactive": true,
-      "deactivatedDate": "2026-11-06"
-    },
-    {
-      "text": "Greater the persons' stature, the more one has to make sure to humble themselves.\nRashi, Berachos 34b",
-      "author": "Rashi, Berachos 34b",
-      "date": "2026-10-21",
-      "inactive": true,
-      "communitySubmission": true,
       "deactivatedDate": "2026-11-06"
     },
     {
@@ -2446,9 +2410,45 @@
       "inactive": true,
       "communitySubmission": true,
       "deactivatedDate": "2026-11-30"
+    },
+    {
+      "text": "The past is behind, learn from it. The future is ahead, prepare for it. The present is here, live it.",
+      "author": "Thomas S. Monson",
+      "date": "2026-11-15",
+      "inactive": true,
+      "deactivatedDate": "2026-12-01"
+    },
+    {
+      "text": "Let your light so shine before men.",
+      "author": "Jesus Christ",
+      "date": "2026-11-15",
+      "inactive": true,
+      "deactivatedDate": "2026-12-01"
+    },
+    {
+      "text": "Better to get on the bike and fall then never to get on the bike at all.",
+      "author": "Dr Goodman",
+      "date": "2026-11-15",
+      "inactive": true,
+      "deactivatedDate": "2026-12-01"
+    },
+    {
+      "text": "A successful marriage requires falling in love many times, always with the same person.",
+      "author": "Mignon McLaughlin",
+      "date": "2026-11-15",
+      "inactive": true,
+      "communitySubmission": true,
+      "deactivatedDate": "2026-12-01"
+    },
+    {
+      "text": "Lift where you stand.",
+      "author": "Dieter F. Uchtdorf",
+      "date": "2026-11-14",
+      "inactive": true,
+      "deactivatedDate": "2026-12-01"
     }
   ],
-  "lastRotation": "2026-11-30",
+  "lastRotation": "2026-12-01",
   "totalQuotes": 356,
   "activeQuotes": 81,
   "inactiveQuotes": 275
