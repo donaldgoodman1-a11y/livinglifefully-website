@@ -1,6 +1,36 @@
 {
   "quotes": [
     {
+      "text": "The cave you fear to enter holds the treasure you seek.",
+      "author": "Joseph Campbell",
+      "date": "2026-12-02",
+      "inactive": false
+    },
+    {
+      "text": "Creativity is the power to reject the past, to change the status quo, and to seek new potential.",
+      "author": "Ai Weiwei",
+      "date": "2026-12-02",
+      "inactive": false
+    },
+    {
+      "text": "The Lord is my shepherd; I shall not want.",
+      "author": "King David",
+      "date": "2026-12-02",
+      "inactive": false
+    },
+    {
+      "text": "We may encounter many defeats but we must not be defeated.",
+      "author": "Maya Angelou",
+      "date": "2026-12-02",
+      "inactive": false
+    },
+    {
+      "text": "Getting old is like climbing a mountain; you get a little out of breath, but the view is much better.",
+      "author": "Ingrid Bergman",
+      "date": "2026-12-02",
+      "inactive": false
+    },
+    {
       "text": "Greater the persons' stature, the more one has to make sure to humble themselves.\nRashi, Berachos 34b",
       "author": "Rashi, Berachos 34b",
       "date": "2026-12-01",
@@ -466,37 +496,6 @@
       "inactive": false
     },
     {
-      "text": "Follow your bliss and the universe will open doors where there were only walls.",
-      "author": "Joseph Campbell",
-      "date": "2026-11-16",
-      "inactive": false
-    },
-    {
-      "text": "Don’t make a project out of yourself. Get out of yourself and help someone else.",
-      "author": "Anonymous Reader",
-      "date": "2026-11-16",
-      "inactive": false,
-      "communitySubmission": true
-    },
-    {
-      "text": "Friendship is born at that moment when one person says to another: What! You too? I thought I was the only one.",
-      "author": "C.S. Lewis",
-      "date": "2026-11-16",
-      "inactive": false
-    },
-    {
-      "text": "Let us not pray to be sheltered from dangers but to be fearless when facing them.",
-      "author": "Rabindranath Tagore",
-      "date": "2026-11-16",
-      "inactive": false
-    },
-    {
-      "text": "You'll miss the best things if you keep your eyes shut.",
-      "author": "Dr. Seuss",
-      "date": "2026-11-15",
-      "inactive": false
-    },
-    {
       "text": "To be happy takes daily practice and daily gratitude.",
       "author": "Anonymous Reader",
       "date": "2026-04-17",
@@ -746,13 +745,6 @@
       "date": "2026-08-07",
       "inactive": true,
       "deactivatedDate": "2026-08-23"
-    },
-    {
-      "text": "Creativity is the power to reject the past, to change the status quo, and to seek new potential.",
-      "author": "Ai Weiwei",
-      "date": "2026-08-08",
-      "inactive": true,
-      "deactivatedDate": "2026-08-24"
     },
     {
       "text": "Experience is what you get when you didn't get what you wanted.",
@@ -1523,13 +1515,6 @@
       "deactivatedDate": "2026-10-29"
     },
     {
-      "text": "The cave you fear to enter holds the treasure you seek.",
-      "author": "Joseph Campbell",
-      "date": "2026-10-13",
-      "inactive": true,
-      "deactivatedDate": "2026-10-29"
-    },
-    {
       "text": "Think left and think right and think low and think high. Oh, the thinks you can think up if only you try!",
       "author": "Dr. Seuss",
       "date": "2026-10-12",
@@ -1771,13 +1756,6 @@
       "deactivatedDate": "2026-11-08"
     },
     {
-      "text": "Getting old is like climbing a mountain; you get a little out of breath, but the view is much better.",
-      "author": "Ingrid Bergman",
-      "date": "2026-10-23",
-      "inactive": true,
-      "deactivatedDate": "2026-11-08"
-    },
-    {
       "text": "It always helps to have people we love beside us when we have to do difficult things in life.",
       "author": "Fred Rogers",
       "date": "2026-10-24",
@@ -1788,13 +1766,6 @@
     {
       "text": "I alone cannot change the world, but I can cast a stone across the waters to create many ripples.",
       "author": "Mother Teresa",
-      "date": "2026-10-24",
-      "inactive": true,
-      "deactivatedDate": "2026-11-09"
-    },
-    {
-      "text": "We may encounter many defeats but we must not be defeated.",
-      "author": "Maya Angelou",
       "date": "2026-10-24",
       "inactive": true,
       "deactivatedDate": "2026-11-09"
@@ -2202,13 +2173,6 @@
       "deactivatedDate": "2026-11-24"
     },
     {
-      "text": "The Lord is my shepherd; I shall not want.",
-      "author": "King David",
-      "date": "2026-11-07",
-      "inactive": true,
-      "deactivatedDate": "2026-11-24"
-    },
-    {
       "text": "Choose faith over fear, and doubt not.",
       "author": "David A. Bednar",
       "date": "2026-11-09",
@@ -2446,9 +2410,45 @@
       "date": "2026-11-14",
       "inactive": true,
       "deactivatedDate": "2026-12-01"
+    },
+    {
+      "text": "Follow your bliss and the universe will open doors where there were only walls.",
+      "author": "Joseph Campbell",
+      "date": "2026-11-16",
+      "inactive": true,
+      "deactivatedDate": "2026-12-02"
+    },
+    {
+      "text": "Don’t make a project out of yourself. Get out of yourself and help someone else.",
+      "author": "Anonymous Reader",
+      "date": "2026-11-16",
+      "inactive": true,
+      "communitySubmission": true,
+      "deactivatedDate": "2026-12-02"
+    },
+    {
+      "text": "Friendship is born at that moment when one person says to another: What! You too? I thought I was the only one.",
+      "author": "C.S. Lewis",
+      "date": "2026-11-16",
+      "inactive": true,
+      "deactivatedDate": "2026-12-02"
+    },
+    {
+      "text": "Let us not pray to be sheltered from dangers but to be fearless when facing them.",
+      "author": "Rabindranath Tagore",
+      "date": "2026-11-16",
+      "inactive": true,
+      "deactivatedDate": "2026-12-02"
+    },
+    {
+      "text": "You'll miss the best things if you keep your eyes shut.",
+      "author": "Dr. Seuss",
+      "date": "2026-11-15",
+      "inactive": true,
+      "deactivatedDate": "2026-12-02"
     }
   ],
-  "lastRotation": "2026-12-01",
+  "lastRotation": "2026-12-02",
   "totalQuotes": 356,
   "activeQuotes": 81,
   "inactiveQuotes": 275
