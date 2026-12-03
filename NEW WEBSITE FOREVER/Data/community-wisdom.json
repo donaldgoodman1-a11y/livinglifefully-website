@@ -1,6 +1,36 @@
 {
   "quotes": [
     {
+      "text": "The privilege of a lifetime is being who you are.",
+      "author": "Joseph Campbell",
+      "date": "2026-12-03",
+      "inactive": false
+    },
+    {
+      "text": "The purpose of our lives is to be happy.",
+      "author": "Dalai Lama",
+      "date": "2026-12-03",
+      "inactive": false
+    },
+    {
+      "text": "You were born to win, but to be a winner, you must plan to win, prepare to win, and expect to win.",
+      "author": "Zig Ziglar",
+      "date": "2026-12-03",
+      "inactive": false
+    },
+    {
+      "text": "Draw a crazy picture, Write a nutty poem, Sing a mumble-gumble song, Whistle through your comb.",
+      "author": "Shel Silverstein",
+      "date": "2026-12-03",
+      "inactive": false
+    },
+    {
+      "text": "Experience is what you get when you didn't get what you wanted.",
+      "author": "Randy Pausch",
+      "date": "2026-12-03",
+      "inactive": false
+    },
+    {
       "text": "The cave you fear to enter holds the treasure you seek.",
       "author": "Joseph Campbell",
       "date": "2026-12-02",
@@ -466,36 +496,6 @@
       "inactive": false
     },
     {
-      "text": "You either walk inside your story and own it or you stand outside your story and hustle for your worthiness.",
-      "author": "Brené Brown",
-      "date": "2026-11-17",
-      "inactive": false
-    },
-    {
-      "text": "The wound is the place where the Light enters you.",
-      "author": "Rumi",
-      "date": "2026-11-17",
-      "inactive": false
-    },
-    {
-      "text": "Do your little bit of good where you are; it's those little bits of good put together that overwhelm the world.",
-      "author": "Desmond Tutu",
-      "date": "2026-11-17",
-      "inactive": false
-    },
-    {
-      "text": "There is no innovation and creativity without failure. Period.",
-      "author": "Brené Brown",
-      "date": "2026-11-17",
-      "inactive": false
-    },
-    {
-      "text": "Waste no more time arguing about what a good man should be. Be one.",
-      "author": "Marcus Aurelius",
-      "date": "2026-11-16",
-      "inactive": false
-    },
-    {
       "text": "To be happy takes daily practice and daily gratitude.",
       "author": "Anonymous Reader",
       "date": "2026-04-17",
@@ -747,13 +747,6 @@
       "deactivatedDate": "2026-08-23"
     },
     {
-      "text": "Experience is what you get when you didn't get what you wanted.",
-      "author": "Randy Pausch",
-      "date": "2026-08-10",
-      "inactive": true,
-      "deactivatedDate": "2026-08-26"
-    },
-    {
       "text": "Do what you can, with what you have, where you are.",
       "author": "Theodore Roosevelt",
       "date": "2026-08-12",
@@ -827,13 +820,6 @@
       "text": "The meeting of two personalities is like the contact of two chemical substances: if there is any reaction, both are transformed.",
       "author": "Carl Jung",
       "date": "2026-08-23",
-      "inactive": true,
-      "deactivatedDate": "2026-09-08"
-    },
-    {
-      "text": "You were born to win, but to be a winner, you must plan to win, prepare to win, and expect to win.",
-      "author": "Zig Ziglar",
-      "date": "2026-08-22",
       "inactive": true,
       "deactivatedDate": "2026-09-08"
     },
@@ -991,13 +977,6 @@
       "date": "2026-09-06",
       "inactive": true,
       "deactivatedDate": "2026-09-22"
-    },
-    {
-      "text": "Draw a crazy picture, Write a nutty poem, Sing a mumble-gumble song, Whistle through your comb.",
-      "author": "Shel Silverstein",
-      "date": "2026-09-07",
-      "inactive": true,
-      "deactivatedDate": "2026-09-23"
     },
     {
       "text": "Great things are done by a series of small things brought together.",
@@ -1260,13 +1239,6 @@
       "date": "2026-09-24",
       "inactive": true,
       "deactivatedDate": "2026-10-11"
-    },
-    {
-      "text": "The purpose of our lives is to be happy.",
-      "author": "Dalai Lama",
-      "date": "2026-09-26",
-      "inactive": true,
-      "deactivatedDate": "2026-10-12"
     },
     {
       "text": "Let yourself be silently drawn by the strange pull of what you really love. It will not lead you astray.",
@@ -1631,13 +1603,6 @@
     {
       "text": "The secret to so many artists living so long is that every painting is a new adventure. So, you see, they're always looking ahead to something new and exciting.",
       "author": "Norman Rockwell",
-      "date": "2026-10-18",
-      "inactive": true,
-      "deactivatedDate": "2026-11-03"
-    },
-    {
-      "text": "The privilege of a lifetime is being who you are.",
-      "author": "Joseph Campbell",
       "date": "2026-10-18",
       "inactive": true,
       "deactivatedDate": "2026-11-03"
@@ -2446,9 +2411,44 @@
       "date": "2026-11-15",
       "inactive": true,
       "deactivatedDate": "2026-12-02"
+    },
+    {
+      "text": "You either walk inside your story and own it or you stand outside your story and hustle for your worthiness.",
+      "author": "Brené Brown",
+      "date": "2026-11-17",
+      "inactive": true,
+      "deactivatedDate": "2026-12-03"
+    },
+    {
+      "text": "The wound is the place where the Light enters you.",
+      "author": "Rumi",
+      "date": "2026-11-17",
+      "inactive": true,
+      "deactivatedDate": "2026-12-03"
+    },
+    {
+      "text": "Do your little bit of good where you are; it's those little bits of good put together that overwhelm the world.",
+      "author": "Desmond Tutu",
+      "date": "2026-11-17",
+      "inactive": true,
+      "deactivatedDate": "2026-12-03"
+    },
+    {
+      "text": "There is no innovation and creativity without failure. Period.",
+      "author": "Brené Brown",
+      "date": "2026-11-17",
+      "inactive": true,
+      "deactivatedDate": "2026-12-03"
+    },
+    {
+      "text": "Waste no more time arguing about what a good man should be. Be one.",
+      "author": "Marcus Aurelius",
+      "date": "2026-11-16",
+      "inactive": true,
+      "deactivatedDate": "2026-12-03"
     }
   ],
-  "lastRotation": "2026-12-02",
+  "lastRotation": "2026-12-03",
   "totalQuotes": 356,
   "activeQuotes": 81,
   "inactiveQuotes": 275
