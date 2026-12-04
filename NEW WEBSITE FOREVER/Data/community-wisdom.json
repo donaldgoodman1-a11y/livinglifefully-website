@@ -1,6 +1,36 @@
 {
   "quotes": [
     {
+      "text": "We delight in the beauty of the butterfly, but rarely admit the changes it has gone through to achieve that beauty.",
+      "author": "Maya Angelou",
+      "date": "2026-12-04",
+      "inactive": false
+    },
+    {
+      "text": "Remember that sometimes not getting what you want is a wonderful stroke of luck.",
+      "author": "Dalai Lama",
+      "date": "2026-12-04",
+      "inactive": false
+    },
+    {
+      "text": "Gratitude is the healthiest of all human emotions.",
+      "author": "Zig Ziglar",
+      "date": "2026-12-04",
+      "inactive": false
+    },
+    {
+      "text": "Spread love everywhere you go. Let no one ever come to you without leaving happier.",
+      "author": "Mother Teresa",
+      "date": "2026-12-04",
+      "inactive": false
+    },
+    {
+      "text": "The best way out is always through.",
+      "author": "Robert Frost",
+      "date": "2026-12-04",
+      "inactive": false
+    },
+    {
       "text": "The privilege of a lifetime is being who you are.",
       "author": "Joseph Campbell",
       "date": "2026-12-03",
@@ -466,36 +496,6 @@
       "inactive": false
     },
     {
-      "text": "The only impossible journey is the one you never begin.",
-      "author": "Tony Robbins",
-      "date": "2026-11-18",
-      "inactive": false
-    },
-    {
-      "text": "Each child brings his own blessing into the world.",
-      "author": "Talmud",
-      "date": "2026-11-18",
-      "inactive": false
-    },
-    {
-      "text": "Nothing can dim the light which shines from within.",
-      "author": "Maya Angelou",
-      "date": "2026-11-18",
-      "inactive": false
-    },
-    {
-      "text": "If you have good thoughts they will shine out of your face like sunbeams and you will always look lovely.",
-      "author": "Roald Dahl",
-      "date": "2026-11-18",
-      "inactive": false
-    },
-    {
-      "text": "Integrity is doing the right thing even when no one is watching.",
-      "author": "C.S. Lewis",
-      "date": "2026-11-17",
-      "inactive": false
-    },
-    {
       "text": "To be happy takes daily practice and daily gratitude.",
       "author": "Anonymous Reader",
       "date": "2026-04-17",
@@ -683,13 +683,6 @@
       "deactivatedDate": "2026-08-10"
     },
     {
-      "text": "Gratitude is the healthiest of all human emotions.",
-      "author": "Zig Ziglar",
-      "date": "2026-07-25",
-      "inactive": true,
-      "deactivatedDate": "2026-08-10"
-    },
-    {
       "text": "Just Let Go!",
       "author": "Anonymous Reader",
       "date": "2026-07-27",
@@ -846,13 +839,6 @@
       "deactivatedDate": "2026-09-10"
     },
     {
-      "text": "Remember that sometimes not getting what you want is a wonderful stroke of luck.",
-      "author": "Dalai Lama",
-      "date": "2026-08-24",
-      "inactive": true,
-      "deactivatedDate": "2026-09-10"
-    },
-    {
       "text": "An investment in knowledge pays the best interest.",
       "author": "Benjamin Franklin",
       "date": "2026-08-26",
@@ -921,13 +907,6 @@
       "date": "2026-08-30",
       "inactive": true,
       "deactivatedDate": "2026-09-16"
-    },
-    {
-      "text": "We delight in the beauty of the butterfly, but rarely admit the changes it has gone through to achieve that beauty.",
-      "author": "Maya Angelou",
-      "date": "2026-09-01",
-      "inactive": true,
-      "deactivatedDate": "2026-09-17"
     },
     {
       "text": "In a gentle way, you can shake the world.",
@@ -1036,13 +1015,6 @@
       "deactivatedDate": "2026-09-26"
     },
     {
-      "text": "Spread love everywhere you go. Let no one ever come to you without leaving happier.",
-      "author": "Mother Teresa",
-      "date": "2026-09-10",
-      "inactive": true,
-      "deactivatedDate": "2026-09-26"
-    },
-    {
       "text": "You can never get a cup of tea large enough or a book long enough to suit me.",
       "author": "C.S. Lewis",
       "date": "2026-09-09",
@@ -1088,13 +1060,6 @@
     {
       "text": "Our prime purpose in this life is to help others. And if you can't help them, at least don't hurt them.",
       "author": "Dalai Lama",
-      "date": "2026-09-15",
-      "inactive": true,
-      "deactivatedDate": "2026-10-01"
-    },
-    {
-      "text": "The best way out is always through.",
-      "author": "Robert Frost",
       "date": "2026-09-15",
       "inactive": true,
       "deactivatedDate": "2026-10-01"
@@ -2446,9 +2411,44 @@
       "date": "2026-11-16",
       "inactive": true,
       "deactivatedDate": "2026-12-03"
+    },
+    {
+      "text": "The only impossible journey is the one you never begin.",
+      "author": "Tony Robbins",
+      "date": "2026-11-18",
+      "inactive": true,
+      "deactivatedDate": "2026-12-04"
+    },
+    {
+      "text": "Each child brings his own blessing into the world.",
+      "author": "Talmud",
+      "date": "2026-11-18",
+      "inactive": true,
+      "deactivatedDate": "2026-12-04"
+    },
+    {
+      "text": "Nothing can dim the light which shines from within.",
+      "author": "Maya Angelou",
+      "date": "2026-11-18",
+      "inactive": true,
+      "deactivatedDate": "2026-12-04"
+    },
+    {
+      "text": "If you have good thoughts they will shine out of your face like sunbeams and you will always look lovely.",
+      "author": "Roald Dahl",
+      "date": "2026-11-18",
+      "inactive": true,
+      "deactivatedDate": "2026-12-04"
+    },
+    {
+      "text": "Integrity is doing the right thing even when no one is watching.",
+      "author": "C.S. Lewis",
+      "date": "2026-11-17",
+      "inactive": true,
+      "deactivatedDate": "2026-12-04"
     }
   ],
-  "lastRotation": "2026-12-03",
+  "lastRotation": "2026-12-04",
   "totalQuotes": 356,
   "activeQuotes": 81,
   "inactiveQuotes": 275
