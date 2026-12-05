@@ -1,6 +1,37 @@
 {
   "quotes": [
     {
+      "text": "Let your light so shine before men.",
+      "author": "Jesus Christ",
+      "date": "2026-12-05",
+      "inactive": false
+    },
+    {
+      "text": "Science is not only compatible with spirituality; it is a profound source of spirituality.",
+      "author": "Carl Sagan",
+      "date": "2026-12-05",
+      "inactive": false,
+      "communitySubmission": true
+    },
+    {
+      "text": "The happiness of your life depends upon the quality of your thoughts.",
+      "author": "Marcus Aurelius",
+      "date": "2026-12-05",
+      "inactive": false
+    },
+    {
+      "text": "Choose faith over fear, and doubt not.",
+      "author": "David A. Bednar",
+      "date": "2026-12-05",
+      "inactive": false
+    },
+    {
+      "text": "Great things are done by a series of small things brought together.",
+      "author": "Vincent Van Gogh",
+      "date": "2026-12-05",
+      "inactive": false
+    },
+    {
       "text": "We delight in the beauty of the butterfly, but rarely admit the changes it has gone through to achieve that beauty.",
       "author": "Maya Angelou",
       "date": "2026-12-04",
@@ -462,37 +493,6 @@
       "text": "Opposition is part of the divine plan.",
       "author": "Dallin H. Oaks",
       "date": "2026-11-19",
-      "inactive": false
-    },
-    {
-      "text": "Life is a performance: don’t focus on the mistakes.",
-      "author": "Dr Goodman",
-      "date": "2026-11-19",
-      "inactive": false,
-      "communitySubmission": true
-    },
-    {
-      "text": "Desire is the father of action.",
-      "author": "Dallin H. Oaks",
-      "date": "2026-11-19",
-      "inactive": false
-    },
-    {
-      "text": "You do not rise to the level of your goals. You fall to the level of your systems.",
-      "author": "James Clear",
-      "date": "2026-11-19",
-      "inactive": false
-    },
-    {
-      "text": "Education is the most powerful weapon which you can use to change the world.",
-      "author": "Nelson Mandela",
-      "date": "2026-11-19",
-      "inactive": false
-    },
-    {
-      "text": "Intelligence plus character—that is the goal of true education.",
-      "author": "Martin Luther King Jr.",
-      "date": "2026-11-18",
       "inactive": false
     },
     {
@@ -958,13 +958,6 @@
       "deactivatedDate": "2026-09-22"
     },
     {
-      "text": "Great things are done by a series of small things brought together.",
-      "author": "Vincent Van Gogh",
-      "date": "2026-09-07",
-      "inactive": true,
-      "deactivatedDate": "2026-09-23"
-    },
-    {
       "text": "Remember: The serenity prayer: God grant me the serenity to accept the things I cannot \nchange; courage to change the things I can; and wisdom to know the difference. Living \none day at a time; enjoying one moment at a time; accepting hardships as the pathway to \npeace; taking, as He did, this sinful world as it is, not as I would have it; trusting that He \nwill make all things right If I surrender to His Will; that I may be reasonably happy in \nthis life and supremely happy with Him forever in the next. Amen",
       "author": "Reinhold Niebuhr",
       "date": "2026-09-06",
@@ -1195,13 +1188,6 @@
       "text": "For every minute you are angry you lose sixty seconds of happiness.",
       "author": "Ralph Waldo Emerson",
       "date": "2026-09-25",
-      "inactive": true,
-      "deactivatedDate": "2026-10-11"
-    },
-    {
-      "text": "The happiness of your life depends upon the quality of your thoughts.",
-      "author": "Marcus Aurelius",
-      "date": "2026-09-24",
       "inactive": true,
       "deactivatedDate": "2026-10-11"
     },
@@ -2103,13 +2089,6 @@
       "deactivatedDate": "2026-11-24"
     },
     {
-      "text": "Choose faith over fear, and doubt not.",
-      "author": "David A. Bednar",
-      "date": "2026-11-09",
-      "inactive": true,
-      "deactivatedDate": "2026-11-25"
-    },
-    {
       "text": "Your visions will become clear only when you can look into your own heart. Who looks outside, dreams; who looks inside, awakes.",
       "author": "Carl Jung",
       "date": "2026-11-09",
@@ -2216,14 +2195,6 @@
       "deactivatedDate": "2026-11-28"
     },
     {
-      "text": "Science is not only compatible with spirituality; it is a profound source of spirituality.",
-      "author": "Carl Sagan",
-      "date": "2026-11-12",
-      "inactive": true,
-      "communitySubmission": true,
-      "deactivatedDate": "2026-11-28"
-    },
-    {
       "text": "As life brings moments that feel too heavy to bear, place your trust in Christ. The burden may remain, but through the Atonement, it no longer rests on you alone.",
       "author": "Natalie LeBaron",
       "date": "2026-11-11",
@@ -2308,13 +2279,6 @@
     {
       "text": "The past is behind, learn from it. The future is ahead, prepare for it. The present is here, live it.",
       "author": "Thomas S. Monson",
-      "date": "2026-11-15",
-      "inactive": true,
-      "deactivatedDate": "2026-12-01"
-    },
-    {
-      "text": "Let your light so shine before men.",
-      "author": "Jesus Christ",
       "date": "2026-11-15",
       "inactive": true,
       "deactivatedDate": "2026-12-01"
@@ -2446,9 +2410,45 @@
       "date": "2026-11-17",
       "inactive": true,
       "deactivatedDate": "2026-12-04"
+    },
+    {
+      "text": "Life is a performance: don’t focus on the mistakes.",
+      "author": "Dr Goodman",
+      "date": "2026-11-19",
+      "inactive": true,
+      "communitySubmission": true,
+      "deactivatedDate": "2026-12-05"
+    },
+    {
+      "text": "Desire is the father of action.",
+      "author": "Dallin H. Oaks",
+      "date": "2026-11-19",
+      "inactive": true,
+      "deactivatedDate": "2026-12-05"
+    },
+    {
+      "text": "You do not rise to the level of your goals. You fall to the level of your systems.",
+      "author": "James Clear",
+      "date": "2026-11-19",
+      "inactive": true,
+      "deactivatedDate": "2026-12-05"
+    },
+    {
+      "text": "Education is the most powerful weapon which you can use to change the world.",
+      "author": "Nelson Mandela",
+      "date": "2026-11-19",
+      "inactive": true,
+      "deactivatedDate": "2026-12-05"
+    },
+    {
+      "text": "Intelligence plus character—that is the goal of true education.",
+      "author": "Martin Luther King Jr.",
+      "date": "2026-11-18",
+      "inactive": true,
+      "deactivatedDate": "2026-12-05"
     }
   ],
-  "lastRotation": "2026-12-04",
+  "lastRotation": "2026-12-05",
   "totalQuotes": 356,
   "activeQuotes": 81,
   "inactiveQuotes": 275
