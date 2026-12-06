@@ -1,6 +1,36 @@
 {
   "quotes": [
     {
+      "text": "You have power over your mind - not outside events. Realize this, and you will find strength.",
+      "author": "Marcus Aurelius",
+      "date": "2026-12-06",
+      "inactive": false
+    },
+    {
+      "text": "No act of kindness, no matter how small, is ever wasted.",
+      "author": "Aesop",
+      "date": "2026-12-06",
+      "inactive": false
+    },
+    {
+      "text": "You do not rise to the level of your goals. You fall to the level of your systems.",
+      "author": "James Clear",
+      "date": "2026-12-06",
+      "inactive": false
+    },
+    {
+      "text": "Wherever you go, go with all your heart.",
+      "author": "Confucius",
+      "date": "2026-12-06",
+      "inactive": false
+    },
+    {
+      "text": "Some day you will be old enough to start reading fairy tales again.",
+      "author": "C.S. Lewis",
+      "date": "2026-12-06",
+      "inactive": false
+    },
+    {
       "text": "Let your light so shine before men.",
       "author": "Jesus Christ",
       "date": "2026-12-05",
@@ -466,36 +496,6 @@
       "inactive": false
     },
     {
-      "text": "The time is always right to do what is right.",
-      "author": "Martin Luther King Jr.",
-      "date": "2026-11-20",
-      "inactive": false
-    },
-    {
-      "text": "Life's most persistent and urgent question is, 'What are you doing for others?'",
-      "author": "Martin Luther King Jr.",
-      "date": "2026-11-20",
-      "inactive": false
-    },
-    {
-      "text": "Knowing your own darkness is the best method for dealing with the darknesses of other people.",
-      "author": "Carl Jung",
-      "date": "2026-11-20",
-      "inactive": false
-    },
-    {
-      "text": "Not all of us can do great things. But we can do small things with great love.",
-      "author": "Mother Teresa",
-      "date": "2026-11-20",
-      "inactive": false
-    },
-    {
-      "text": "Opposition is part of the divine plan.",
-      "author": "Dallin H. Oaks",
-      "date": "2026-11-19",
-      "inactive": false
-    },
-    {
       "text": "To be happy takes daily practice and daily gratitude.",
       "author": "Anonymous Reader",
       "date": "2026-04-17",
@@ -616,13 +616,6 @@
       "date": "2026-07-14",
       "inactive": true,
       "deactivatedDate": "2026-07-29"
-    },
-    {
-      "text": "You have power over your mind - not outside events. Realize this, and you will find strength.",
-      "author": "Marcus Aurelius",
-      "date": "2026-07-15",
-      "inactive": true,
-      "deactivatedDate": "2026-07-30"
     },
     {
       "text": "Success lies in one’s ability to learn from mistakes.",
@@ -1220,13 +1213,6 @@
       "deactivatedDate": "2026-10-14"
     },
     {
-      "text": "No act of kindness, no matter how small, is ever wasted.",
-      "author": "Aesop",
-      "date": "2026-09-28",
-      "inactive": true,
-      "deactivatedDate": "2026-10-14"
-    },
-    {
       "text": "You're off to great places! Today is your day! Your mountain is waiting, so get on your way!",
       "author": "Dr. Seuss",
       "date": "2026-09-29",
@@ -1267,13 +1253,6 @@
       "date": "2026-09-30",
       "inactive": true,
       "deactivatedDate": "2026-10-17"
-    },
-    {
-      "text": "Some day you will be old enough to start reading fairy tales again.",
-      "author": "C.S. Lewis",
-      "date": "2026-10-02",
-      "inactive": true,
-      "deactivatedDate": "2026-10-18"
     },
     {
       "text": "It is your reaction to adversity, not the adversity itself, that determines how your life's story will develop.",
@@ -1519,13 +1498,6 @@
     {
       "text": "The best way to predict your future is to create it.",
       "author": "Abraham Lincoln",
-      "date": "2026-10-17",
-      "inactive": true,
-      "deactivatedDate": "2026-11-02"
-    },
-    {
-      "text": "Wherever you go, go with all your heart.",
-      "author": "Confucius",
       "date": "2026-10-17",
       "inactive": true,
       "deactivatedDate": "2026-11-02"
@@ -2427,13 +2399,6 @@
       "deactivatedDate": "2026-12-05"
     },
     {
-      "text": "You do not rise to the level of your goals. You fall to the level of your systems.",
-      "author": "James Clear",
-      "date": "2026-11-19",
-      "inactive": true,
-      "deactivatedDate": "2026-12-05"
-    },
-    {
       "text": "Education is the most powerful weapon which you can use to change the world.",
       "author": "Nelson Mandela",
       "date": "2026-11-19",
@@ -2446,9 +2411,44 @@
       "date": "2026-11-18",
       "inactive": true,
       "deactivatedDate": "2026-12-05"
+    },
+    {
+      "text": "The time is always right to do what is right.",
+      "author": "Martin Luther King Jr.",
+      "date": "2026-11-20",
+      "inactive": true,
+      "deactivatedDate": "2026-12-06"
+    },
+    {
+      "text": "Life's most persistent and urgent question is, 'What are you doing for others?'",
+      "author": "Martin Luther King Jr.",
+      "date": "2026-11-20",
+      "inactive": true,
+      "deactivatedDate": "2026-12-06"
+    },
+    {
+      "text": "Knowing your own darkness is the best method for dealing with the darknesses of other people.",
+      "author": "Carl Jung",
+      "date": "2026-11-20",
+      "inactive": true,
+      "deactivatedDate": "2026-12-06"
+    },
+    {
+      "text": "Not all of us can do great things. But we can do small things with great love.",
+      "author": "Mother Teresa",
+      "date": "2026-11-20",
+      "inactive": true,
+      "deactivatedDate": "2026-12-06"
+    },
+    {
+      "text": "Opposition is part of the divine plan.",
+      "author": "Dallin H. Oaks",
+      "date": "2026-11-19",
+      "inactive": true,
+      "deactivatedDate": "2026-12-06"
     }
   ],
-  "lastRotation": "2026-12-05",
+  "lastRotation": "2026-12-06",
   "totalQuotes": 356,
   "activeQuotes": 81,
   "inactiveQuotes": 275
