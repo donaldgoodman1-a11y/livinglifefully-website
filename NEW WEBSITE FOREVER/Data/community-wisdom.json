@@ -1,6 +1,37 @@
 {
   "quotes": [
     {
+      "text": "let GO",
+      "author": "Anonymous Reader",
+      "date": "2026-12-07",
+      "inactive": false
+    },
+    {
+      "text": "I feel that there is nothing more truly artistic than to love people.",
+      "author": "Vincent Van Gogh",
+      "date": "2026-12-07",
+      "inactive": false
+    },
+    {
+      "text": "Not all those who wander are lost.",
+      "author": "J.R.R. Tolkien",
+      "date": "2026-12-07",
+      "inactive": false
+    },
+    {
+      "text": "Press your lips together, and don’t be in a hurry to answer.",
+      "author": "The Talmud: Avodah Zarah 35 a",
+      "date": "2026-12-07",
+      "inactive": false,
+      "communitySubmission": true
+    },
+    {
+      "text": "Very little is needed to make a happy life; it is all within yourself, in your way of thinking.",
+      "author": "Marcus Aurelius",
+      "date": "2026-12-07",
+      "inactive": false
+    },
+    {
       "text": "You have power over your mind - not outside events. Realize this, and you will find strength.",
       "author": "Marcus Aurelius",
       "date": "2026-12-06",
@@ -462,38 +493,6 @@
       "date": "2026-11-21",
       "inactive": false,
       "communitySubmission": true
-    },
-    {
-      "text": "Walk as if you are kissing the Earth with your feet.",
-      "author": "Thich Nhat Hanh",
-      "date": "2026-11-21",
-      "inactive": false
-    },
-    {
-      "text": "There is something you must remember. You are braver than you believe, stronger than you seem, and smarter than you think. But the most important thing is, even if we’re apart, I’ll always be with you.",
-      "author": "Christopher Robin",
-      "date": "2026-11-21",
-      "inactive": false,
-      "communitySubmission": true
-    },
-    {
-      "text": "Wise men speak because they have something to say; fools because they have to say something.",
-      "author": "Plato",
-      "date": "2026-11-21",
-      "inactive": false
-    },
-    {
-      "text": "He who doesn’t see God everywhere isn’t capable of seeing Him anywhere.\nKotzker Rebbe",
-      "author": "Kotzker Rebbe",
-      "date": "2026-11-21",
-      "inactive": false,
-      "communitySubmission": true
-    },
-    {
-      "text": "I learned that courage was not the absence of fear, but the triumph over it.",
-      "author": "Nelson Mandela",
-      "date": "2026-11-20",
-      "inactive": false
     },
     {
       "text": "To be happy takes daily practice and daily gratitude.",
@@ -1694,22 +1693,8 @@
       "deactivatedDate": "2026-11-11"
     },
     {
-      "text": "I feel that there is nothing more truly artistic than to love people.",
-      "author": "Vincent Van Gogh",
-      "date": "2026-10-26",
-      "inactive": true,
-      "deactivatedDate": "2026-11-11"
-    },
-    {
       "text": "Those who have a 'why' to live, can bear with almost any 'how'.",
       "author": "Viktor Frankl",
-      "date": "2026-10-27",
-      "inactive": true,
-      "deactivatedDate": "2026-11-12"
-    },
-    {
-      "text": "Very little is needed to make a happy life; it is all within yourself, in your way of thinking.",
-      "author": "Marcus Aurelius",
       "date": "2026-10-27",
       "inactive": true,
       "deactivatedDate": "2026-11-12"
@@ -1747,14 +1732,6 @@
       "author": "Epictetus",
       "date": "2026-10-28",
       "inactive": true,
-      "deactivatedDate": "2026-11-13"
-    },
-    {
-      "text": "Press your lips together, and don’t be in a hurry to answer.",
-      "author": "The Talmud: Avodah Zarah 35 a",
-      "date": "2026-10-28",
-      "inactive": true,
-      "communitySubmission": true,
       "deactivatedDate": "2026-11-13"
     },
     {
@@ -2111,13 +2088,6 @@
       "deactivatedDate": "2026-11-26"
     },
     {
-      "text": "let GO",
-      "author": "Anonymous Reader",
-      "date": "2026-11-09",
-      "inactive": true,
-      "deactivatedDate": "2026-11-26"
-    },
-    {
       "text": "The most glorious moments in your life are not the so-called days of success, but rather those days when out of dejection and despair you feel rise in you a challenge to life.",
       "author": "Gustave Flaubert",
       "date": "2026-11-11",
@@ -2135,13 +2105,6 @@
       "text": "The Lord loves effort.",
       "author": "Russell M. Nelson",
       "date": "2026-11-11",
-      "inactive": true,
-      "deactivatedDate": "2026-11-27"
-    },
-    {
-      "text": "Not all those who wander are lost.",
-      "author": "J.R.R. Tolkien",
-      "date": "2026-11-10",
       "inactive": true,
       "deactivatedDate": "2026-11-27"
     },
@@ -2446,9 +2409,46 @@
       "date": "2026-11-19",
       "inactive": true,
       "deactivatedDate": "2026-12-06"
+    },
+    {
+      "text": "Walk as if you are kissing the Earth with your feet.",
+      "author": "Thich Nhat Hanh",
+      "date": "2026-11-21",
+      "inactive": true,
+      "deactivatedDate": "2026-12-07"
+    },
+    {
+      "text": "There is something you must remember. You are braver than you believe, stronger than you seem, and smarter than you think. But the most important thing is, even if we’re apart, I’ll always be with you.",
+      "author": "Christopher Robin",
+      "date": "2026-11-21",
+      "inactive": true,
+      "communitySubmission": true,
+      "deactivatedDate": "2026-12-07"
+    },
+    {
+      "text": "Wise men speak because they have something to say; fools because they have to say something.",
+      "author": "Plato",
+      "date": "2026-11-21",
+      "inactive": true,
+      "deactivatedDate": "2026-12-07"
+    },
+    {
+      "text": "He who doesn’t see God everywhere isn’t capable of seeing Him anywhere.\nKotzker Rebbe",
+      "author": "Kotzker Rebbe",
+      "date": "2026-11-21",
+      "inactive": true,
+      "communitySubmission": true,
+      "deactivatedDate": "2026-12-07"
+    },
+    {
+      "text": "I learned that courage was not the absence of fear, but the triumph over it.",
+      "author": "Nelson Mandela",
+      "date": "2026-11-20",
+      "inactive": true,
+      "deactivatedDate": "2026-12-07"
     }
   ],
-  "lastRotation": "2026-12-06",
+  "lastRotation": "2026-12-07",
   "totalQuotes": 356,
   "activeQuotes": 81,
   "inactiveQuotes": 275
