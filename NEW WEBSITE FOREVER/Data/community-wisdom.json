@@ -1,6 +1,36 @@
 {
   "quotes": [
     {
+      "text": "You're off to great places! Today is your day! Your mountain is waiting, so get on your way!",
+      "author": "Dr. Seuss",
+      "date": "2026-12-08",
+      "inactive": false
+    },
+    {
+      "text": "Tell me and I forget. Teach me and I remember. Involve me and I learn.",
+      "author": "Benjamin Franklin",
+      "date": "2026-12-08",
+      "inactive": false
+    },
+    {
+      "text": "A single sunbeam is enough to drive away many shadows.",
+      "author": "St. Francis of Assisi",
+      "date": "2026-12-08",
+      "inactive": false
+    },
+    {
+      "text": "Lift where you stand.",
+      "author": "Dieter F. Uchtdorf",
+      "date": "2026-12-08",
+      "inactive": false
+    },
+    {
+      "text": "What we insistently desire, over time, is what we will eventually become.",
+      "author": "Neal A. Maxwell",
+      "date": "2026-12-08",
+      "inactive": false
+    },
+    {
       "text": "let GO",
       "author": "Anonymous Reader",
       "date": "2026-12-07",
@@ -462,37 +492,6 @@
       "author": "Abraham Lincoln",
       "date": "2026-11-22",
       "inactive": false
-    },
-    {
-      "text": "A small act is worth a million thoughts.",
-      "author": "Ai Weiwei",
-      "date": "2026-11-22",
-      "inactive": false
-    },
-    {
-      "text": "Do not go where the path may lead, go instead where there is no path and leave a trail.",
-      "author": "Ralph Waldo Emerson",
-      "date": "2026-11-22",
-      "inactive": false
-    },
-    {
-      "text": "Vulnerability is not winning or losing; it's having the courage to show up and be seen when we have no control over the outcome.",
-      "author": "Brené Brown",
-      "date": "2026-11-22",
-      "inactive": false
-    },
-    {
-      "text": "A little nonsense now and then is relished by the wisest men.",
-      "author": "Roald Dahl",
-      "date": "2026-11-22",
-      "inactive": false
-    },
-    {
-      "text": "Hugh B. Brown wrote: We ask for strength and God gives us difficulties, which makes us \nstrong. We pray for wisdom and God sends us problems, the solution of which develops \nwisdom. We plead for prosperity and God gives us brain and brawn to work. We plead \nfor courage and God gives us dangers to overcome. We ask for favors and God gives us \nopportunities. This is the answer.”",
-      "author": "Hugh B Brown",
-      "date": "2026-11-21",
-      "inactive": false,
-      "communitySubmission": true
     },
     {
       "text": "To be happy takes daily practice and daily gratitude.",
@@ -1212,13 +1211,6 @@
       "deactivatedDate": "2026-10-14"
     },
     {
-      "text": "You're off to great places! Today is your day! Your mountain is waiting, so get on your way!",
-      "author": "Dr. Seuss",
-      "date": "2026-09-29",
-      "inactive": true,
-      "deactivatedDate": "2026-10-15"
-    },
-    {
       "text": "The brick walls are there for a reason. They're not there to keep us out. The brick walls are there to give us a chance to show how badly we want something.",
       "author": "Randy Pausch",
       "date": "2026-09-29",
@@ -1374,13 +1366,6 @@
       "deactivatedDate": "2026-10-25"
     },
     {
-      "text": "A single sunbeam is enough to drive away many shadows.",
-      "author": "St. Francis of Assisi",
-      "date": "2026-10-10",
-      "inactive": true,
-      "deactivatedDate": "2026-10-26"
-    },
-    {
       "text": "Someone I loved once gave me a box full of darkness. It took me years to understand that this too, was a gift.",
       "author": "Mary Oliver",
       "date": "2026-10-09",
@@ -1432,13 +1417,6 @@
     {
       "text": "We can press forward with steadfastness in Christ.",
       "author": "David A. Bednar",
-      "date": "2026-10-14",
-      "inactive": true,
-      "deactivatedDate": "2026-10-30"
-    },
-    {
-      "text": "Tell me and I forget. Teach me and I remember. Involve me and I learn.",
-      "author": "Benjamin Franklin",
       "date": "2026-10-14",
       "inactive": true,
       "deactivatedDate": "2026-10-30"
@@ -1968,13 +1946,6 @@
       "deactivatedDate": "2026-11-21"
     },
     {
-      "text": "What we insistently desire, over time, is what we will eventually become.",
-      "author": "Neal A. Maxwell",
-      "date": "2026-11-06",
-      "inactive": true,
-      "deactivatedDate": "2026-11-22"
-    },
-    {
       "text": "Go confidently in the direction of your dreams. Live the life you have imagined.",
       "author": "Henry David Thoreau",
       "date": "2026-11-06",
@@ -2234,13 +2205,6 @@
       "deactivatedDate": "2026-12-01"
     },
     {
-      "text": "Lift where you stand.",
-      "author": "Dieter F. Uchtdorf",
-      "date": "2026-11-14",
-      "inactive": true,
-      "deactivatedDate": "2026-12-01"
-    },
-    {
       "text": "Follow your bliss and the universe will open doors where there were only walls.",
       "author": "Joseph Campbell",
       "date": "2026-11-16",
@@ -2446,9 +2410,45 @@
       "date": "2026-11-20",
       "inactive": true,
       "deactivatedDate": "2026-12-07"
+    },
+    {
+      "text": "A small act is worth a million thoughts.",
+      "author": "Ai Weiwei",
+      "date": "2026-11-22",
+      "inactive": true,
+      "deactivatedDate": "2026-12-08"
+    },
+    {
+      "text": "Do not go where the path may lead, go instead where there is no path and leave a trail.",
+      "author": "Ralph Waldo Emerson",
+      "date": "2026-11-22",
+      "inactive": true,
+      "deactivatedDate": "2026-12-08"
+    },
+    {
+      "text": "Vulnerability is not winning or losing; it's having the courage to show up and be seen when we have no control over the outcome.",
+      "author": "Brené Brown",
+      "date": "2026-11-22",
+      "inactive": true,
+      "deactivatedDate": "2026-12-08"
+    },
+    {
+      "text": "A little nonsense now and then is relished by the wisest men.",
+      "author": "Roald Dahl",
+      "date": "2026-11-22",
+      "inactive": true,
+      "deactivatedDate": "2026-12-08"
+    },
+    {
+      "text": "Hugh B. Brown wrote: We ask for strength and God gives us difficulties, which makes us \nstrong. We pray for wisdom and God sends us problems, the solution of which develops \nwisdom. We plead for prosperity and God gives us brain and brawn to work. We plead \nfor courage and God gives us dangers to overcome. We ask for favors and God gives us \nopportunities. This is the answer.”",
+      "author": "Hugh B Brown",
+      "date": "2026-11-21",
+      "inactive": true,
+      "communitySubmission": true,
+      "deactivatedDate": "2026-12-08"
     }
   ],
-  "lastRotation": "2026-12-07",
+  "lastRotation": "2026-12-08",
   "totalQuotes": 356,
   "activeQuotes": 81,
   "inactiveQuotes": 275
