@@ -1,6 +1,36 @@
 {
   "quotes": [
     {
+      "text": "You don't have to be great to start, but you have to start to be great.",
+      "author": "Zig Ziglar",
+      "date": "2026-12-09",
+      "inactive": false
+    },
+    {
+      "text": "Even miracles take a little time.",
+      "author": "Fairy Godmother, Cinderella",
+      "date": "2026-12-09",
+      "inactive": false
+    },
+    {
+      "text": "We must be willing to let go of the life we planned so as to have the life that is waiting for us.",
+      "author": "Joseph Campbell",
+      "date": "2026-12-09",
+      "inactive": false
+    },
+    {
+      "text": "Don't you quit. You keep walking. You keep trying. There is help and happiness ahead.",
+      "author": "Jeffrey R. Holland",
+      "date": "2026-12-09",
+      "inactive": false
+    },
+    {
+      "text": "Isn't it funny how day by day nothing changes, but when you look back, everything is different.",
+      "author": "C.S. Lewis",
+      "date": "2026-12-09",
+      "inactive": false
+    },
+    {
       "text": "You're off to great places! Today is your day! Your mountain is waiting, so get on your way!",
       "author": "Dr. Seuss",
       "date": "2026-12-08",
@@ -464,36 +494,6 @@
       "communitySubmission": true
     },
     {
-      "text": "Freedom is never given; it is won.",
-      "author": "A. Philip Randolph",
-      "date": "2026-11-23",
-      "inactive": false
-    },
-    {
-      "text": "The mind is everything. What you think you become.",
-      "author": "Buddha",
-      "date": "2026-11-23",
-      "inactive": false
-    },
-    {
-      "text": "The impediment to action advances action. What stands in the way becomes the way.",
-      "author": "Marcus Aurelius",
-      "date": "2026-11-23",
-      "inactive": false
-    },
-    {
-      "text": "Never let a problem to be solved become more important than a person to be loved.",
-      "author": "Thomas S. Monson",
-      "date": "2026-11-23",
-      "inactive": false
-    },
-    {
-      "text": "I am not bound to win, but I am bound to be true. I am not bound to succeed, but I am bound to live by the light that I have.",
-      "author": "Abraham Lincoln",
-      "date": "2026-11-22",
-      "inactive": false
-    },
-    {
       "text": "To be happy takes daily practice and daily gratitude.",
       "author": "Anonymous Reader",
       "date": "2026-04-17",
@@ -515,13 +515,6 @@
       "inactive": true,
       "communitySubmission": true,
       "deactivatedDate": "2026-05-22"
-    },
-    {
-      "text": "Isn't it funny how day by day nothing changes, but when you look back, everything is different.",
-      "author": "C.S. Lewis",
-      "date": "2026-05-20",
-      "inactive": true,
-      "deactivatedDate": "2026-06-02"
     },
     {
       "text": "Knowing yourself is the beginning of all wisdom.",
@@ -694,13 +687,6 @@
       "date": "2026-07-29",
       "inactive": true,
       "deactivatedDate": "2026-08-14"
-    },
-    {
-      "text": "We must be willing to let go of the life we planned so as to have the life that is waiting for us.",
-      "author": "Joseph Campbell",
-      "date": "2026-07-31",
-      "inactive": true,
-      "deactivatedDate": "2026-08-15"
     },
     {
       "text": "I grew up like a neglected weed, ignorant of liberty, having no experience of it.",
@@ -967,13 +953,6 @@
       "text": "Peace begins with a smile.",
       "author": "Mother Teresa",
       "date": "2026-09-08",
-      "inactive": true,
-      "deactivatedDate": "2026-09-24"
-    },
-    {
-      "text": "Don't you quit. You keep walking. You keep trying. There is help and happiness ahead.",
-      "author": "Jeffrey R. Holland",
-      "date": "2026-09-07",
       "inactive": true,
       "deactivatedDate": "2026-09-24"
     },
@@ -1394,13 +1373,6 @@
       "deactivatedDate": "2026-10-28"
     },
     {
-      "text": "Even miracles take a little time.",
-      "author": "Fairy Godmother, Cinderella",
-      "date": "2026-10-13",
-      "inactive": true,
-      "deactivatedDate": "2026-10-29"
-    },
-    {
       "text": "Think left and think right and think low and think high. Oh, the thinks you can think up if only you try!",
       "author": "Dr. Seuss",
       "date": "2026-10-12",
@@ -1744,13 +1716,6 @@
     {
       "text": "We suffer more often in imagination than in reality.",
       "author": "Seneca",
-      "date": "2026-10-30",
-      "inactive": true,
-      "deactivatedDate": "2026-11-15"
-    },
-    {
-      "text": "You don't have to be great to start, but you have to start to be great.",
-      "author": "Zig Ziglar",
       "date": "2026-10-30",
       "inactive": true,
       "deactivatedDate": "2026-11-15"
@@ -2446,9 +2411,44 @@
       "inactive": true,
       "communitySubmission": true,
       "deactivatedDate": "2026-12-08"
+    },
+    {
+      "text": "Freedom is never given; it is won.",
+      "author": "A. Philip Randolph",
+      "date": "2026-11-23",
+      "inactive": true,
+      "deactivatedDate": "2026-12-09"
+    },
+    {
+      "text": "The mind is everything. What you think you become.",
+      "author": "Buddha",
+      "date": "2026-11-23",
+      "inactive": true,
+      "deactivatedDate": "2026-12-09"
+    },
+    {
+      "text": "The impediment to action advances action. What stands in the way becomes the way.",
+      "author": "Marcus Aurelius",
+      "date": "2026-11-23",
+      "inactive": true,
+      "deactivatedDate": "2026-12-09"
+    },
+    {
+      "text": "Never let a problem to be solved become more important than a person to be loved.",
+      "author": "Thomas S. Monson",
+      "date": "2026-11-23",
+      "inactive": true,
+      "deactivatedDate": "2026-12-09"
+    },
+    {
+      "text": "I am not bound to win, but I am bound to be true. I am not bound to succeed, but I am bound to live by the light that I have.",
+      "author": "Abraham Lincoln",
+      "date": "2026-11-22",
+      "inactive": true,
+      "deactivatedDate": "2026-12-09"
     }
   ],
-  "lastRotation": "2026-12-08",
+  "lastRotation": "2026-12-09",
   "totalQuotes": 356,
   "activeQuotes": 81,
   "inactiveQuotes": 275
