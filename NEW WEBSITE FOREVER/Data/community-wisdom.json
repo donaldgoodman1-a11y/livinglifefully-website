@@ -1,6 +1,36 @@
 {
   "quotes": [
     {
+      "text": "Why fit in when you were born to stand out?",
+      "author": "Dr. Seuss",
+      "date": "2026-12-10",
+      "inactive": false
+    },
+    {
+      "text": "Happiness depends upon ourselves.",
+      "author": "Aristotle",
+      "date": "2026-12-10",
+      "inactive": false
+    },
+    {
+      "text": "Wise men speak because they have something to say; fools because they have to say something.",
+      "author": "Plato",
+      "date": "2026-12-10",
+      "inactive": false
+    },
+    {
+      "text": "Waste no more time arguing about what a good man should be. Be one.",
+      "author": "Marcus Aurelius",
+      "date": "2026-12-10",
+      "inactive": false
+    },
+    {
+      "text": "The meeting of two personalities is like the contact of two chemical substances: if there is any reaction, both are transformed.",
+      "author": "Carl Jung",
+      "date": "2026-12-10",
+      "inactive": false
+    },
+    {
       "text": "You don't have to be great to start, but you have to start to be great.",
       "author": "Zig Ziglar",
       "date": "2026-12-09",
@@ -463,37 +493,6 @@
       "inactive": false
     },
     {
-      "text": "And we know that all things work together for good to them that love God.",
-      "author": "Paul the Apostle",
-      "date": "2026-11-24",
-      "inactive": false
-    },
-    {
-      "text": "People often say that motivation doesn't last. Well, neither does bathing—that's why we recommend it daily.",
-      "author": "Zig Ziglar",
-      "date": "2026-11-24",
-      "inactive": false
-    },
-    {
-      "text": "Start by doing what's necessary; then do what's possible; and suddenly you are doing the impossible.",
-      "author": "St. Francis of Assisi",
-      "date": "2026-11-24",
-      "inactive": false
-    },
-    {
-      "text": "It's kind of fun to do the impossible.",
-      "author": "Walt Disney",
-      "date": "2026-11-24",
-      "inactive": false
-    },
-    {
-      "text": "Sometimes the future changes quickly and completely, and we’re left with only the choice of what to do next. We can choose to be afraid of it. Just stand there trembling, not moving, assuming the worst that can happen. Or we step forward into the unknown, and assume it will be brilliant.\nDr. Cristina Yang (Sandra Oh) in “Grey’s Anatomy”",
-      "author": "Anonymous Reader",
-      "date": "2026-11-23",
-      "inactive": false,
-      "communitySubmission": true
-    },
-    {
       "text": "To be happy takes daily practice and daily gratitude.",
       "author": "Anonymous Reader",
       "date": "2026-04-17",
@@ -787,13 +786,6 @@
       "deactivatedDate": "2026-09-07"
     },
     {
-      "text": "The meeting of two personalities is like the contact of two chemical substances: if there is any reaction, both are transformed.",
-      "author": "Carl Jung",
-      "date": "2026-08-23",
-      "inactive": true,
-      "deactivatedDate": "2026-09-08"
-    },
-    {
       "text": "The secret of staying young is to live honestly, eat slowly, and lie about your age.",
       "author": "Lucille Ball",
       "date": "2026-08-23",
@@ -941,13 +933,6 @@
       "inactive": true,
       "communitySubmission": true,
       "deactivatedDate": "2026-09-23"
-    },
-    {
-      "text": "Happiness depends upon ourselves.",
-      "author": "Aristotle",
-      "date": "2026-09-08",
-      "inactive": true,
-      "deactivatedDate": "2026-09-24"
     },
     {
       "text": "Peace begins with a smile.",
@@ -2031,13 +2016,6 @@
       "deactivatedDate": "2026-11-27"
     },
     {
-      "text": "Why fit in when you were born to stand out?",
-      "author": "Dr. Seuss",
-      "date": "2026-11-11",
-      "inactive": true,
-      "deactivatedDate": "2026-11-27"
-    },
-    {
       "text": "The Lord loves effort.",
       "author": "Russell M. Nelson",
       "date": "2026-11-11",
@@ -2234,13 +2212,6 @@
       "deactivatedDate": "2026-12-03"
     },
     {
-      "text": "Waste no more time arguing about what a good man should be. Be one.",
-      "author": "Marcus Aurelius",
-      "date": "2026-11-16",
-      "inactive": true,
-      "deactivatedDate": "2026-12-03"
-    },
-    {
       "text": "The only impossible journey is the one you never begin.",
       "author": "Tony Robbins",
       "date": "2026-11-18",
@@ -2355,13 +2326,6 @@
       "deactivatedDate": "2026-12-07"
     },
     {
-      "text": "Wise men speak because they have something to say; fools because they have to say something.",
-      "author": "Plato",
-      "date": "2026-11-21",
-      "inactive": true,
-      "deactivatedDate": "2026-12-07"
-    },
-    {
       "text": "He who doesn’t see God everywhere isn’t capable of seeing Him anywhere.\nKotzker Rebbe",
       "author": "Kotzker Rebbe",
       "date": "2026-11-21",
@@ -2446,9 +2410,45 @@
       "date": "2026-11-22",
       "inactive": true,
       "deactivatedDate": "2026-12-09"
+    },
+    {
+      "text": "And we know that all things work together for good to them that love God.",
+      "author": "Paul the Apostle",
+      "date": "2026-11-24",
+      "inactive": true,
+      "deactivatedDate": "2026-12-10"
+    },
+    {
+      "text": "People often say that motivation doesn't last. Well, neither does bathing—that's why we recommend it daily.",
+      "author": "Zig Ziglar",
+      "date": "2026-11-24",
+      "inactive": true,
+      "deactivatedDate": "2026-12-10"
+    },
+    {
+      "text": "Start by doing what's necessary; then do what's possible; and suddenly you are doing the impossible.",
+      "author": "St. Francis of Assisi",
+      "date": "2026-11-24",
+      "inactive": true,
+      "deactivatedDate": "2026-12-10"
+    },
+    {
+      "text": "It's kind of fun to do the impossible.",
+      "author": "Walt Disney",
+      "date": "2026-11-24",
+      "inactive": true,
+      "deactivatedDate": "2026-12-10"
+    },
+    {
+      "text": "Sometimes the future changes quickly and completely, and we’re left with only the choice of what to do next. We can choose to be afraid of it. Just stand there trembling, not moving, assuming the worst that can happen. Or we step forward into the unknown, and assume it will be brilliant.\nDr. Cristina Yang (Sandra Oh) in “Grey’s Anatomy”",
+      "author": "Anonymous Reader",
+      "date": "2026-11-23",
+      "inactive": true,
+      "communitySubmission": true,
+      "deactivatedDate": "2026-12-10"
     }
   ],
-  "lastRotation": "2026-12-09",
+  "lastRotation": "2026-12-10",
   "totalQuotes": 356,
   "activeQuotes": 81,
   "inactiveQuotes": 275
