@@ -1,6 +1,36 @@
 {
   "quotes": [
     {
+      "text": "Opposition is part of the divine plan.",
+      "author": "Dallin H. Oaks",
+      "date": "2026-12-11",
+      "inactive": false
+    },
+    {
+      "text": "I am seeking, I am striving, I am in it with all my heart.",
+      "author": "Vincent Van Gogh",
+      "date": "2026-12-11",
+      "inactive": false
+    },
+    {
+      "text": "Hope is being able to see that there is light despite all of the darkness.",
+      "author": "Desmond Tutu",
+      "date": "2026-12-11",
+      "inactive": false
+    },
+    {
+      "text": "All we have to decide is what to do with the time that is given us.",
+      "author": "J.R.R. Tolkien",
+      "date": "2026-12-11",
+      "inactive": false
+    },
+    {
+      "text": "People do not decide their futures, they decide their habits and their habits decide their futures.",
+      "author": "F.M. Alexander",
+      "date": "2026-12-11",
+      "inactive": false
+    },
+    {
       "text": "Why fit in when you were born to stand out?",
       "author": "Dr. Seuss",
       "date": "2026-12-10",
@@ -460,36 +490,6 @@
       "text": "Today you are you, that is truer than true. There is no one alive who is youer than you.",
       "author": "Dr. Seuss",
       "date": "2026-11-25",
-      "inactive": false
-    },
-    {
-      "text": "I can't die but once.",
-      "author": "Harriet Tubman",
-      "date": "2026-11-25",
-      "inactive": false
-    },
-    {
-      "text": "Sometimes the questions are complicated and the answers are simple.",
-      "author": "Dr. Seuss",
-      "date": "2026-11-25",
-      "inactive": false
-    },
-    {
-      "text": "Without a struggle, there can be no progress.",
-      "author": "Frederick Douglass",
-      "date": "2026-11-25",
-      "inactive": false
-    },
-    {
-      "text": "It does not matter how slowly you go as long as you do not stop.",
-      "author": "Confucius",
-      "date": "2026-11-25",
-      "inactive": false
-    },
-    {
-      "text": "Listen to the mustn'ts, child. Listen to the don'ts. Listen to the shouldn'ts, the impossibles, the won'ts. Then listen close to me... Anything can happen, child. Anything can be.",
-      "author": "Shel Silverstein",
-      "date": "2026-11-24",
       "inactive": false
     },
     {
@@ -1557,13 +1557,6 @@
       "deactivatedDate": "2026-11-07"
     },
     {
-      "text": "I am seeking, I am striving, I am in it with all my heart.",
-      "author": "Vincent Van Gogh",
-      "date": "2026-10-22",
-      "inactive": true,
-      "deactivatedDate": "2026-11-07"
-    },
-    {
       "text": "Faith is to believe what you do not see; the reward of this faith is to see what you believe.",
       "author": "St. Augustine",
       "date": "2026-10-22",
@@ -1589,13 +1582,6 @@
       "text": "I alone cannot change the world, but I can cast a stone across the waters to create many ripples.",
       "author": "Mother Teresa",
       "date": "2026-10-24",
-      "inactive": true,
-      "deactivatedDate": "2026-11-09"
-    },
-    {
-      "text": "People do not decide their futures, they decide their habits and their habits decide their futures.",
-      "author": "F.M. Alexander",
-      "date": "2026-10-23",
       "inactive": true,
       "deactivatedDate": "2026-11-09"
     },
@@ -1679,13 +1665,6 @@
     {
       "text": "Everything can be taken from a man but one thing: the last of the human freedoms—to choose one's attitude in any given set of circumstances.",
       "author": "Viktor Frankl",
-      "date": "2026-10-29",
-      "inactive": true,
-      "deactivatedDate": "2026-11-14"
-    },
-    {
-      "text": "All we have to decide is what to do with the time that is given us.",
-      "author": "J.R.R. Tolkien",
       "date": "2026-10-29",
       "inactive": true,
       "deactivatedDate": "2026-11-14"
@@ -1919,13 +1898,6 @@
     {
       "text": "Great minds discuss ideas; average minds discuss events; small minds discuss people.",
       "author": "Eleanor Roosevelt",
-      "date": "2026-11-07",
-      "inactive": true,
-      "deactivatedDate": "2026-11-23"
-    },
-    {
-      "text": "Hope is being able to see that there is light despite all of the darkness.",
-      "author": "Desmond Tutu",
       "date": "2026-11-07",
       "inactive": true,
       "deactivatedDate": "2026-11-23"
@@ -2304,13 +2276,6 @@
       "deactivatedDate": "2026-12-06"
     },
     {
-      "text": "Opposition is part of the divine plan.",
-      "author": "Dallin H. Oaks",
-      "date": "2026-11-19",
-      "inactive": true,
-      "deactivatedDate": "2026-12-06"
-    },
-    {
       "text": "Walk as if you are kissing the Earth with your feet.",
       "author": "Thich Nhat Hanh",
       "date": "2026-11-21",
@@ -2446,9 +2411,44 @@
       "inactive": true,
       "communitySubmission": true,
       "deactivatedDate": "2026-12-10"
+    },
+    {
+      "text": "I can't die but once.",
+      "author": "Harriet Tubman",
+      "date": "2026-11-25",
+      "inactive": true,
+      "deactivatedDate": "2026-12-11"
+    },
+    {
+      "text": "Sometimes the questions are complicated and the answers are simple.",
+      "author": "Dr. Seuss",
+      "date": "2026-11-25",
+      "inactive": true,
+      "deactivatedDate": "2026-12-11"
+    },
+    {
+      "text": "Without a struggle, there can be no progress.",
+      "author": "Frederick Douglass",
+      "date": "2026-11-25",
+      "inactive": true,
+      "deactivatedDate": "2026-12-11"
+    },
+    {
+      "text": "It does not matter how slowly you go as long as you do not stop.",
+      "author": "Confucius",
+      "date": "2026-11-25",
+      "inactive": true,
+      "deactivatedDate": "2026-12-11"
+    },
+    {
+      "text": "Listen to the mustn'ts, child. Listen to the don'ts. Listen to the shouldn'ts, the impossibles, the won'ts. Then listen close to me... Anything can happen, child. Anything can be.",
+      "author": "Shel Silverstein",
+      "date": "2026-11-24",
+      "inactive": true,
+      "deactivatedDate": "2026-12-11"
     }
   ],
-  "lastRotation": "2026-12-10",
+  "lastRotation": "2026-12-11",
   "totalQuotes": 356,
   "activeQuotes": 81,
   "inactiveQuotes": 275
