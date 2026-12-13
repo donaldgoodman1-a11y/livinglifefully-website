@@ -1,6 +1,37 @@
 {
   "quotes": [
     {
+      "text": "When it's over, I want to say: all my life I was a bride married to amazement.",
+      "author": "Mary Oliver",
+      "date": "2026-12-13",
+      "inactive": false
+    },
+    {
+      "text": "I learned that courage was not the absence of fear, but the triumph over it.",
+      "author": "Nelson Mandela",
+      "date": "2026-12-13",
+      "inactive": false
+    },
+    {
+      "text": "Everything has beauty, but not everyone sees it.",
+      "author": "Confucius",
+      "date": "2026-12-13",
+      "inactive": false
+    },
+    {
+      "text": "Sometimes the future changes quickly and completely, and we’re left with only the choice of what to do next. We can choose to be afraid of it. Just stand there trembling, not moving, assuming the worst that can happen. Or we step forward into the unknown, and assume it will be brilliant.\nDr. Cristina Yang (Sandra Oh) in “Grey’s Anatomy”",
+      "author": "Anonymous Reader",
+      "date": "2026-12-13",
+      "inactive": false,
+      "communitySubmission": true
+    },
+    {
+      "text": "The impediment to action advances action. What stands in the way becomes the way.",
+      "author": "Ryan Holiday",
+      "date": "2026-12-13",
+      "inactive": false
+    },
+    {
       "text": "Every action you take is a vote for the type of person you wish to become.",
       "author": "James Clear",
       "date": "2026-12-12",
@@ -459,36 +490,6 @@
       "text": "Faith does not eliminate questions. But faith knows where to take them.",
       "author": "Elisabeth Elliot",
       "date": "2026-11-27",
-      "inactive": false
-    },
-    {
-      "text": "Peace comes from within. Do not seek it without.",
-      "author": "Buddha",
-      "date": "2026-11-27",
-      "inactive": false
-    },
-    {
-      "text": "You know you've reached middle age when you're cautioned to slow down by your doctor, instead of by the police.",
-      "author": "Joan Rivers",
-      "date": "2026-11-27",
-      "inactive": false
-    },
-    {
-      "text": "Believe you can and you're halfway there.",
-      "author": "Theodore Roosevelt",
-      "date": "2026-11-27",
-      "inactive": false
-    },
-    {
-      "text": "Be who God meant you to be and you will set the world on fire.",
-      "author": "St. Catherine of Siena",
-      "date": "2026-11-27",
-      "inactive": false
-    },
-    {
-      "text": "The best and most beautiful things in the world cannot be seen or even touched - they must be felt with the heart.",
-      "author": "Helen Keller",
-      "date": "2026-11-26",
       "inactive": false
     },
     {
@@ -1146,13 +1147,6 @@
       "deactivatedDate": "2026-10-13"
     },
     {
-      "text": "The impediment to action advances action. What stands in the way becomes the way.",
-      "author": "Ryan Holiday",
-      "date": "2026-09-28",
-      "inactive": true,
-      "deactivatedDate": "2026-10-14"
-    },
-    {
       "text": "The brick walls are there for a reason. They're not there to keep us out. The brick walls are there to give us a chance to show how badly we want something.",
       "author": "Randy Pausch",
       "date": "2026-09-29",
@@ -1418,13 +1412,6 @@
       "text": "Peace comes from within. Do not seek it without.",
       "author": "Thich Nhat Hanh",
       "date": "2026-10-17",
-      "inactive": true,
-      "deactivatedDate": "2026-11-02"
-    },
-    {
-      "text": "Everything has beauty, but not everyone sees it.",
-      "author": "Confucius",
-      "date": "2026-10-16",
       "inactive": true,
       "deactivatedDate": "2026-11-02"
     },
@@ -1874,13 +1861,6 @@
       "deactivatedDate": "2026-11-23"
     },
     {
-      "text": "When it's over, I want to say: all my life I was a bride married to amazement.",
-      "author": "Mary Oliver",
-      "date": "2026-11-08",
-      "inactive": true,
-      "deactivatedDate": "2026-11-24"
-    },
-    {
       "text": "If you're going through hell, keep going.",
       "author": "Winston Churchill",
       "date": "2026-11-08",
@@ -2263,13 +2243,6 @@
       "deactivatedDate": "2026-12-07"
     },
     {
-      "text": "I learned that courage was not the absence of fear, but the triumph over it.",
-      "author": "Nelson Mandela",
-      "date": "2026-11-20",
-      "inactive": true,
-      "deactivatedDate": "2026-12-07"
-    },
-    {
       "text": "A small act is worth a million thoughts.",
       "author": "Ai Weiwei",
       "date": "2026-11-22",
@@ -2369,14 +2342,6 @@
       "deactivatedDate": "2026-12-10"
     },
     {
-      "text": "Sometimes the future changes quickly and completely, and we’re left with only the choice of what to do next. We can choose to be afraid of it. Just stand there trembling, not moving, assuming the worst that can happen. Or we step forward into the unknown, and assume it will be brilliant.\nDr. Cristina Yang (Sandra Oh) in “Grey’s Anatomy”",
-      "author": "Anonymous Reader",
-      "date": "2026-11-23",
-      "inactive": true,
-      "communitySubmission": true,
-      "deactivatedDate": "2026-12-10"
-    },
-    {
       "text": "I can't die but once.",
       "author": "Harriet Tubman",
       "date": "2026-11-25",
@@ -2446,9 +2411,44 @@
       "date": "2026-11-25",
       "inactive": true,
       "deactivatedDate": "2026-12-12"
+    },
+    {
+      "text": "Peace comes from within. Do not seek it without.",
+      "author": "Buddha",
+      "date": "2026-11-27",
+      "inactive": true,
+      "deactivatedDate": "2026-12-13"
+    },
+    {
+      "text": "You know you've reached middle age when you're cautioned to slow down by your doctor, instead of by the police.",
+      "author": "Joan Rivers",
+      "date": "2026-11-27",
+      "inactive": true,
+      "deactivatedDate": "2026-12-13"
+    },
+    {
+      "text": "Believe you can and you're halfway there.",
+      "author": "Theodore Roosevelt",
+      "date": "2026-11-27",
+      "inactive": true,
+      "deactivatedDate": "2026-12-13"
+    },
+    {
+      "text": "Be who God meant you to be and you will set the world on fire.",
+      "author": "St. Catherine of Siena",
+      "date": "2026-11-27",
+      "inactive": true,
+      "deactivatedDate": "2026-12-13"
+    },
+    {
+      "text": "The best and most beautiful things in the world cannot be seen or even touched - they must be felt with the heart.",
+      "author": "Helen Keller",
+      "date": "2026-11-26",
+      "inactive": true,
+      "deactivatedDate": "2026-12-13"
     }
   ],
-  "lastRotation": "2026-12-12",
+  "lastRotation": "2026-12-13",
   "totalQuotes": 356,
   "activeQuotes": 81,
   "inactiveQuotes": 275
