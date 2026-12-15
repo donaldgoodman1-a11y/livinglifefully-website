@@ -1,6 +1,36 @@
 {
   "quotes": [
     {
+      "text": "Be who God meant you to be and you will set the world on fire.",
+      "author": "St. Catherine of Siena",
+      "date": "2026-12-15",
+      "inactive": false
+    },
+    {
+      "text": "Life's most persistent and urgent question is, 'What are you doing for others?'",
+      "author": "Martin Luther King Jr.",
+      "date": "2026-12-15",
+      "inactive": false
+    },
+    {
+      "text": "Someone I loved once gave me a box full of darkness. It took me years to understand that this too, was a gift.",
+      "author": "Mary Oliver",
+      "date": "2026-12-15",
+      "inactive": false
+    },
+    {
+      "text": "Life is to be enjoyed, not endured.",
+      "author": "Gordon B. Hinckley",
+      "date": "2026-12-15",
+      "inactive": false
+    },
+    {
+      "text": "Doubt your doubts before you doubt your faith.",
+      "author": "Dieter F. Uchtdorf",
+      "date": "2026-12-15",
+      "inactive": false
+    },
+    {
       "text": "Good inspiration is based on good information.",
       "author": "Russell M. Nelson",
       "date": "2026-12-14",
@@ -460,36 +490,6 @@
       "text": "Humanity must seek what is NOT simple and obvious using the simple and obvious.",
       "author": "Musonius Rufus",
       "date": "2026-11-29",
-      "inactive": false
-    },
-    {
-      "text": "The spiritual gift of agency, the freedom to choose, is essential to our growth.",
-      "author": "Dallin H. Oaks",
-      "date": "2026-11-29",
-      "inactive": false
-    },
-    {
-      "text": "To bear trials with a calm mind robs misfortune of its strength and burden.",
-      "author": "Seneca",
-      "date": "2026-11-29",
-      "inactive": false
-    },
-    {
-      "text": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
-      "author": "Aristotle",
-      "date": "2026-11-29",
-      "inactive": false
-    },
-    {
-      "text": "There is no greater agony than bearing an untold story inside you.",
-      "author": "Maya Angelou",
-      "date": "2026-11-29",
-      "inactive": false
-    },
-    {
-      "text": "What lies behind us and what lies before us are tiny matters compared to what lies within us.",
-      "author": "Ralph Waldo Emerson",
-      "date": "2026-11-28",
       "inactive": false
     },
     {
@@ -1288,13 +1288,6 @@
       "deactivatedDate": "2026-10-25"
     },
     {
-      "text": "Someone I loved once gave me a box full of darkness. It took me years to understand that this too, was a gift.",
-      "author": "Mary Oliver",
-      "date": "2026-10-09",
-      "inactive": true,
-      "deactivatedDate": "2026-10-26"
-    },
-    {
       "text": "Accept the things to which fate binds you, and love the people with whom fate brings you together.",
       "author": "Marcus Aurelius",
       "date": "2026-10-11",
@@ -1411,13 +1404,6 @@
     {
       "text": "Because a thing seems difficult for you, do not think it impossible for anyone to accomplish.",
       "author": "Marcus Aurelius",
-      "date": "2026-10-19",
-      "inactive": true,
-      "deactivatedDate": "2026-11-04"
-    },
-    {
-      "text": "Doubt your doubts before you doubt your faith.",
-      "author": "Dieter F. Uchtdorf",
       "date": "2026-10-19",
       "inactive": true,
       "deactivatedDate": "2026-11-04"
@@ -1773,13 +1759,6 @@
       "text": "Quick to observe means quick to act.",
       "author": "David A. Bednar",
       "date": "2026-11-04",
-      "inactive": true,
-      "deactivatedDate": "2026-11-20"
-    },
-    {
-      "text": "Life is to be enjoyed, not endured.",
-      "author": "Gordon B. Hinckley",
-      "date": "2026-11-03",
       "inactive": true,
       "deactivatedDate": "2026-11-20"
     },
@@ -2164,13 +2143,6 @@
       "deactivatedDate": "2026-12-06"
     },
     {
-      "text": "Life's most persistent and urgent question is, 'What are you doing for others?'",
-      "author": "Martin Luther King Jr.",
-      "date": "2026-11-20",
-      "inactive": true,
-      "deactivatedDate": "2026-12-06"
-    },
-    {
       "text": "Knowing your own darkness is the best method for dealing with the darknesses of other people.",
       "author": "Carl Jung",
       "date": "2026-11-20",
@@ -2399,13 +2371,6 @@
       "deactivatedDate": "2026-12-13"
     },
     {
-      "text": "Be who God meant you to be and you will set the world on fire.",
-      "author": "St. Catherine of Siena",
-      "date": "2026-11-27",
-      "inactive": true,
-      "deactivatedDate": "2026-12-13"
-    },
-    {
       "text": "The best and most beautiful things in the world cannot be seen or even touched - they must be felt with the heart.",
       "author": "Helen Keller",
       "date": "2026-11-26",
@@ -2446,9 +2411,44 @@
       "date": "2026-11-27",
       "inactive": true,
       "deactivatedDate": "2026-12-14"
+    },
+    {
+      "text": "The spiritual gift of agency, the freedom to choose, is essential to our growth.",
+      "author": "Dallin H. Oaks",
+      "date": "2026-11-29",
+      "inactive": true,
+      "deactivatedDate": "2026-12-15"
+    },
+    {
+      "text": "To bear trials with a calm mind robs misfortune of its strength and burden.",
+      "author": "Seneca",
+      "date": "2026-11-29",
+      "inactive": true,
+      "deactivatedDate": "2026-12-15"
+    },
+    {
+      "text": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
+      "author": "Aristotle",
+      "date": "2026-11-29",
+      "inactive": true,
+      "deactivatedDate": "2026-12-15"
+    },
+    {
+      "text": "There is no greater agony than bearing an untold story inside you.",
+      "author": "Maya Angelou",
+      "date": "2026-11-29",
+      "inactive": true,
+      "deactivatedDate": "2026-12-15"
+    },
+    {
+      "text": "What lies behind us and what lies before us are tiny matters compared to what lies within us.",
+      "author": "Ralph Waldo Emerson",
+      "date": "2026-11-28",
+      "inactive": true,
+      "deactivatedDate": "2026-12-15"
     }
   ],
-  "lastRotation": "2026-12-14",
+  "lastRotation": "2026-12-15",
   "totalQuotes": 356,
   "activeQuotes": 81,
   "inactiveQuotes": 275
