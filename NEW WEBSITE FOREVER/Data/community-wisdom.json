@@ -1,6 +1,37 @@
 {
   "quotes": [
     {
+      "text": "We do not need magic to transform our world. We carry all the power we need inside ourselves already.",
+      "author": "J.K. Rowling",
+      "date": "2026-12-17",
+      "inactive": false
+    },
+    {
+      "text": "There is something you must remember. You are braver than you believe, stronger than you seem, and smarter than you think. But the most important thing is, even if we’re apart, I’ll always be with you.",
+      "author": "Christopher Robin",
+      "date": "2026-12-17",
+      "inactive": false,
+      "communitySubmission": true
+    },
+    {
+      "text": "It is only with the heart that one can see rightly; what is essential is invisible to the eye.",
+      "author": "Antoine de Saint-Exupéry",
+      "date": "2026-12-17",
+      "inactive": false
+    },
+    {
+      "text": "Keep your face to the sunshine and you cannot see a shadow.",
+      "author": "Helen Keller",
+      "date": "2026-12-17",
+      "inactive": false
+    },
+    {
+      "text": "If you judge people, you have no time to love them.",
+      "author": "Mother Teresa",
+      "date": "2026-12-17",
+      "inactive": false
+    },
+    {
       "text": "Life is like riding a bicycle. To keep your balance, you must keep moving.",
       "author": "Albert Einstein",
       "date": "2026-12-16",
@@ -462,38 +493,6 @@
       "communitySubmission": true
     },
     {
-      "text": "Our greatest glory is not in never falling, but in rising every time we fall.",
-      "author": "Confucius",
-      "date": "2026-12-01",
-      "inactive": false
-    },
-    {
-      "text": "An artist never works under ideal conditions. If they existed, his work wouldn’t exist, for the artist doesn’t live in a vacuum. Some sort of pressure must exist.",
-      "author": "Andre Tarkovsky",
-      "date": "2026-12-01",
-      "inactive": false,
-      "communitySubmission": true
-    },
-    {
-      "text": "Get up every day and try a little harder than the day before.",
-      "author": "Emeril Lagassi",
-      "date": "2026-12-01",
-      "inactive": false,
-      "communitySubmission": true
-    },
-    {
-      "text": "You must do the things you think you cannot do.",
-      "author": "Eleanor Roosevelt",
-      "date": "2026-12-01",
-      "inactive": false
-    },
-    {
-      "text": "Act as if what you do makes a difference. It does.",
-      "author": "William James",
-      "date": "2026-11-30",
-      "inactive": false
-    },
-    {
       "text": "To be happy takes daily practice and daily gratitude.",
       "author": "Anonymous Reader",
       "date": "2026-04-17",
@@ -644,13 +643,6 @@
       "date": "2026-07-21",
       "inactive": true,
       "deactivatedDate": "2026-08-06"
-    },
-    {
-      "text": "If you judge people, you have no time to love them.",
-      "author": "Mother Teresa",
-      "date": "2026-07-24",
-      "inactive": true,
-      "deactivatedDate": "2026-08-09"
     },
     {
       "text": "The beginning is the most important part of the work.",
@@ -825,13 +817,6 @@
     {
       "text": "You don't have to be the victim of your environment. You can also be the architect of it.",
       "author": "James Clear",
-      "date": "2026-08-27",
-      "inactive": true,
-      "deactivatedDate": "2026-09-13"
-    },
-    {
-      "text": "Keep your face to the sunshine and you cannot see a shadow.",
-      "author": "Helen Keller",
       "date": "2026-08-27",
       "inactive": true,
       "deactivatedDate": "2026-09-13"
@@ -1460,13 +1445,6 @@
       "deactivatedDate": "2026-11-06"
     },
     {
-      "text": "It is only with the heart that one can see rightly; what is essential is invisible to the eye.",
-      "author": "Antoine de Saint-Exupéry",
-      "date": "2026-10-22",
-      "inactive": true,
-      "deactivatedDate": "2026-11-07"
-    },
-    {
       "text": "Faith is to believe what you do not see; the reward of this faith is to see what you believe.",
       "author": "St. Augustine",
       "date": "2026-10-22",
@@ -1547,13 +1525,6 @@
     {
       "text": "It is better to light a candle than curse the darkness.",
       "author": "Eleanor Roosevelt",
-      "date": "2026-10-28",
-      "inactive": true,
-      "deactivatedDate": "2026-11-13"
-    },
-    {
-      "text": "We do not need magic to transform our world. We carry all the power we need inside ourselves already.",
-      "author": "J.K. Rowling",
       "date": "2026-10-28",
       "inactive": true,
       "deactivatedDate": "2026-11-13"
@@ -2137,14 +2108,6 @@
       "deactivatedDate": "2026-12-07"
     },
     {
-      "text": "There is something you must remember. You are braver than you believe, stronger than you seem, and smarter than you think. But the most important thing is, even if we’re apart, I’ll always be with you.",
-      "author": "Christopher Robin",
-      "date": "2026-11-21",
-      "inactive": true,
-      "communitySubmission": true,
-      "deactivatedDate": "2026-12-07"
-    },
-    {
       "text": "He who doesn’t see God everywhere isn’t capable of seeing Him anywhere.\nKotzker Rebbe",
       "author": "Kotzker Rebbe",
       "date": "2026-11-21",
@@ -2446,9 +2409,46 @@
       "date": "2026-11-29",
       "inactive": true,
       "deactivatedDate": "2026-12-16"
+    },
+    {
+      "text": "Our greatest glory is not in never falling, but in rising every time we fall.",
+      "author": "Confucius",
+      "date": "2026-12-01",
+      "inactive": true,
+      "deactivatedDate": "2026-12-17"
+    },
+    {
+      "text": "An artist never works under ideal conditions. If they existed, his work wouldn’t exist, for the artist doesn’t live in a vacuum. Some sort of pressure must exist.",
+      "author": "Andre Tarkovsky",
+      "date": "2026-12-01",
+      "inactive": true,
+      "communitySubmission": true,
+      "deactivatedDate": "2026-12-17"
+    },
+    {
+      "text": "Get up every day and try a little harder than the day before.",
+      "author": "Emeril Lagassi",
+      "date": "2026-12-01",
+      "inactive": true,
+      "communitySubmission": true,
+      "deactivatedDate": "2026-12-17"
+    },
+    {
+      "text": "You must do the things you think you cannot do.",
+      "author": "Eleanor Roosevelt",
+      "date": "2026-12-01",
+      "inactive": true,
+      "deactivatedDate": "2026-12-17"
+    },
+    {
+      "text": "Act as if what you do makes a difference. It does.",
+      "author": "William James",
+      "date": "2026-11-30",
+      "inactive": true,
+      "deactivatedDate": "2026-12-17"
     }
   ],
-  "lastRotation": "2026-12-16",
+  "lastRotation": "2026-12-17",
   "totalQuotes": 356,
   "activeQuotes": 81,
   "inactiveQuotes": 275
