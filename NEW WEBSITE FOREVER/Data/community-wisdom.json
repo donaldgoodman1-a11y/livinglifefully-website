@@ -1,6 +1,36 @@
 {
   "quotes": [
     {
+      "text": "No man is crushed by misfortune unless he has first been deceived by prosperity.\n-Seneca",
+      "author": "Seneca",
+      "date": "2026-12-18",
+      "inactive": false
+    },
+    {
+      "text": "The brick walls are there for a reason. They're not there to keep us out. The brick walls are there to give us a chance to show how badly we want something.",
+      "author": "Randy Pausch",
+      "date": "2026-12-18",
+      "inactive": false
+    },
+    {
+      "text": "I have learned that if one advances confidently in the direction of his dreams, he will meet with a success unexpected in common hours.",
+      "author": "Henry David Thoreau",
+      "date": "2026-12-18",
+      "inactive": false
+    },
+    {
+      "text": "Whatever you are, be a good one.",
+      "author": "Abraham Lincoln",
+      "date": "2026-12-18",
+      "inactive": false
+    },
+    {
+      "text": "The enabling power of the Atonement strengthens us.",
+      "author": "David A. Bednar",
+      "date": "2026-12-18",
+      "inactive": false
+    },
+    {
       "text": "We do not need magic to transform our world. We carry all the power we need inside ourselves already.",
       "author": "J.K. Rowling",
       "date": "2026-12-17",
@@ -462,50 +492,12 @@
       "inactive": false
     },
     {
-      "text": "Creativity is the power to reject the past, to change the status quo, and to seek new potential.",
-      "author": "Ai Weiwei",
-      "date": "2026-12-02",
-      "inactive": false
-    },
-    {
-      "text": "The Lord is my shepherd; I shall not want.",
-      "author": "King David",
-      "date": "2026-12-02",
-      "inactive": false
-    },
-    {
-      "text": "We may encounter many defeats but we must not be defeated.",
-      "author": "Maya Angelou",
-      "date": "2026-12-02",
-      "inactive": false
-    },
-    {
-      "text": "Getting old is like climbing a mountain; you get a little out of breath, but the view is much better.",
-      "author": "Ingrid Bergman",
-      "date": "2026-12-02",
-      "inactive": false
-    },
-    {
-      "text": "Greater the persons' stature, the more one has to make sure to humble themselves.\nRashi, Berachos 34b",
-      "author": "Rashi, Berachos 34b",
-      "date": "2026-12-01",
-      "inactive": false,
-      "communitySubmission": true
-    },
-    {
       "text": "To be happy takes daily practice and daily gratitude.",
       "author": "Anonymous Reader",
       "date": "2026-04-17",
       "inactive": true,
       "communitySubmission": true,
       "deactivatedDate": "2026-04-27"
-    },
-    {
-      "text": "Whatever you are, be a good one.",
-      "author": "Abraham Lincoln",
-      "date": "2026-05-02",
-      "inactive": true,
-      "deactivatedDate": "2026-05-13"
     },
     {
       "text": "“Strong minds discuss ideas, average minds discuss events, weak minds discuss people”",
@@ -667,13 +659,6 @@
       "deactivatedDate": "2026-08-11"
     },
     {
-      "text": "I have learned that if one advances confidently in the direction of his dreams, he will meet with a success unexpected in common hours.",
-      "author": "Henry David Thoreau",
-      "date": "2026-07-29",
-      "inactive": true,
-      "deactivatedDate": "2026-08-14"
-    },
-    {
       "text": "I grew up like a neglected weed, ignorant of liberty, having no experience of it.",
       "author": "Harriet Tubman",
       "date": "2026-07-31",
@@ -714,13 +699,6 @@
       "date": "2026-08-12",
       "inactive": true,
       "deactivatedDate": "2026-08-28"
-    },
-    {
-      "text": "The enabling power of the Atonement strengthens us.",
-      "author": "David A. Bednar",
-      "date": "2026-08-13",
-      "inactive": true,
-      "deactivatedDate": "2026-08-29"
     },
     {
       "text": "It's not about how to achieve your dreams, it's about how to lead your life. If you lead your life the right way, the karma will take care of itself.",
@@ -1110,13 +1088,6 @@
       "date": "2026-09-27",
       "inactive": true,
       "deactivatedDate": "2026-10-13"
-    },
-    {
-      "text": "The brick walls are there for a reason. They're not there to keep us out. The brick walls are there to give us a chance to show how badly we want something.",
-      "author": "Randy Pausch",
-      "date": "2026-09-29",
-      "inactive": true,
-      "deactivatedDate": "2026-10-15"
     },
     {
       "text": "A cheerful heart is good medicine.",
@@ -1791,13 +1762,6 @@
       "deactivatedDate": "2026-11-25"
     },
     {
-      "text": "No man is crushed by misfortune unless he has first been deceived by prosperity.\n-Seneca",
-      "author": "Seneca",
-      "date": "2026-11-09",
-      "inactive": true,
-      "deactivatedDate": "2026-11-25"
-    },
-    {
       "text": "If there is no struggle, there is no progress.",
       "author": "Frederick Douglass",
       "date": "2026-11-08",
@@ -2446,9 +2410,45 @@
       "date": "2026-11-30",
       "inactive": true,
       "deactivatedDate": "2026-12-17"
+    },
+    {
+      "text": "Creativity is the power to reject the past, to change the status quo, and to seek new potential.",
+      "author": "Ai Weiwei",
+      "date": "2026-12-02",
+      "inactive": true,
+      "deactivatedDate": "2026-12-18"
+    },
+    {
+      "text": "The Lord is my shepherd; I shall not want.",
+      "author": "King David",
+      "date": "2026-12-02",
+      "inactive": true,
+      "deactivatedDate": "2026-12-18"
+    },
+    {
+      "text": "We may encounter many defeats but we must not be defeated.",
+      "author": "Maya Angelou",
+      "date": "2026-12-02",
+      "inactive": true,
+      "deactivatedDate": "2026-12-18"
+    },
+    {
+      "text": "Getting old is like climbing a mountain; you get a little out of breath, but the view is much better.",
+      "author": "Ingrid Bergman",
+      "date": "2026-12-02",
+      "inactive": true,
+      "deactivatedDate": "2026-12-18"
+    },
+    {
+      "text": "Greater the persons' stature, the more one has to make sure to humble themselves.\nRashi, Berachos 34b",
+      "author": "Rashi, Berachos 34b",
+      "date": "2026-12-01",
+      "inactive": true,
+      "communitySubmission": true,
+      "deactivatedDate": "2026-12-18"
     }
   ],
-  "lastRotation": "2026-12-17",
+  "lastRotation": "2026-12-18",
   "totalQuotes": 356,
   "activeQuotes": 81,
   "inactiveQuotes": 275
