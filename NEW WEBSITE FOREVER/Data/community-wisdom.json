@@ -1,6 +1,38 @@
 {
   "quotes": [
     {
+      "text": "Let us always meet each other with smile, for the smile is the beginning of love.",
+      "author": "Mother Teresa",
+      "date": "2026-12-20",
+      "inactive": false
+    },
+    {
+      "text": "Peace comes from within. Do not seek it without.",
+      "author": "Thich Nhat Hanh",
+      "date": "2026-12-20",
+      "inactive": false
+    },
+    {
+      "text": "Remember: The serenity prayer: God grant me the serenity to accept the things I cannot \nchange; courage to change the things I can; and wisdom to know the difference. Living \none day at a time; enjoying one moment at a time; accepting hardships as the pathway to \npeace; taking, as He did, this sinful world as it is, not as I would have it; trusting that He \nwill make all things right If I surrender to His Will; that I may be reasonably happy in \nthis life and supremely happy with Him forever in the next. Amen",
+      "author": "Reinhold Niebuhr",
+      "date": "2026-12-20",
+      "inactive": false,
+      "communitySubmission": true
+    },
+    {
+      "text": "Thousands of candles can be lighted from a single candle. Happiness never decreases by being shared.",
+      "author": "Buddha",
+      "date": "2026-12-20",
+      "inactive": false
+    },
+    {
+      "text": "Love loves to love love.",
+      "author": "James Joyce “Ulysses”",
+      "date": "2026-12-20",
+      "inactive": false,
+      "communitySubmission": true
+    },
+    {
       "text": "Raise your words, not voice. It is rain that grows flowers, not thunder.",
       "author": "Rumi",
       "date": "2026-12-19",
@@ -463,36 +495,6 @@
       "inactive": false
     },
     {
-      "text": "Remember that sometimes not getting what you want is a wonderful stroke of luck.",
-      "author": "Dalai Lama",
-      "date": "2026-12-04",
-      "inactive": false
-    },
-    {
-      "text": "Gratitude is the healthiest of all human emotions.",
-      "author": "Zig Ziglar",
-      "date": "2026-12-04",
-      "inactive": false
-    },
-    {
-      "text": "Spread love everywhere you go. Let no one ever come to you without leaving happier.",
-      "author": "Mother Teresa",
-      "date": "2026-12-04",
-      "inactive": false
-    },
-    {
-      "text": "The best way out is always through.",
-      "author": "Robert Frost",
-      "date": "2026-12-04",
-      "inactive": false
-    },
-    {
-      "text": "The privilege of a lifetime is being who you are.",
-      "author": "Joseph Campbell",
-      "date": "2026-12-03",
-      "inactive": false
-    },
-    {
       "text": "To be happy takes daily practice and daily gratitude.",
       "author": "Anonymous Reader",
       "date": "2026-04-17",
@@ -871,14 +873,6 @@
       "deactivatedDate": "2026-09-22"
     },
     {
-      "text": "Remember: The serenity prayer: God grant me the serenity to accept the things I cannot \nchange; courage to change the things I can; and wisdom to know the difference. Living \none day at a time; enjoying one moment at a time; accepting hardships as the pathway to \npeace; taking, as He did, this sinful world as it is, not as I would have it; trusting that He \nwill make all things right If I surrender to His Will; that I may be reasonably happy in \nthis life and supremely happy with Him forever in the next. Amen",
-      "author": "Reinhold Niebuhr",
-      "date": "2026-09-06",
-      "inactive": true,
-      "communitySubmission": true,
-      "deactivatedDate": "2026-09-23"
-    },
-    {
       "text": "Peace begins with a smile.",
       "author": "Mother Teresa",
       "date": "2026-09-08",
@@ -1011,13 +1005,6 @@
       "date": "2026-09-20",
       "inactive": true,
       "deactivatedDate": "2026-10-07"
-    },
-    {
-      "text": "Let us always meet each other with smile, for the smile is the beginning of love.",
-      "author": "Mother Teresa",
-      "date": "2026-09-22",
-      "inactive": true,
-      "deactivatedDate": "2026-10-08"
     },
     {
       "text": "The quieter you become, the more you can hear.",
@@ -1311,13 +1298,6 @@
       "deactivatedDate": "2026-11-02"
     },
     {
-      "text": "Peace comes from within. Do not seek it without.",
-      "author": "Thich Nhat Hanh",
-      "date": "2026-10-17",
-      "inactive": true,
-      "deactivatedDate": "2026-11-02"
-    },
-    {
       "text": "The secret to so many artists living so long is that every painting is a new adventure. So, you see, they're always looking ahead to something new and exciting.",
       "author": "Norman Rockwell",
       "date": "2026-10-18",
@@ -1587,14 +1567,6 @@
       "deactivatedDate": "2026-11-17"
     },
     {
-      "text": "Love loves to love love.",
-      "author": "James Joyce “Ulysses”",
-      "date": "2026-11-02",
-      "inactive": true,
-      "communitySubmission": true,
-      "deactivatedDate": "2026-11-18"
-    },
-    {
       "text": "Because you are alive, everything is possible.",
       "author": "Thich Nhat Hanh",
       "date": "2026-11-02",
@@ -1733,13 +1705,6 @@
       "date": "2026-11-08",
       "inactive": true,
       "deactivatedDate": "2026-11-24"
-    },
-    {
-      "text": "Thousands of candles can be lighted from a single candle. Happiness never decreases by being shared.",
-      "author": "Buddha",
-      "date": "2026-11-09",
-      "inactive": true,
-      "deactivatedDate": "2026-11-25"
     },
     {
       "text": "If there is no struggle, there is no progress.",
@@ -2446,9 +2411,44 @@
       "date": "2026-12-02",
       "inactive": true,
       "deactivatedDate": "2026-12-19"
+    },
+    {
+      "text": "Remember that sometimes not getting what you want is a wonderful stroke of luck.",
+      "author": "Dalai Lama",
+      "date": "2026-12-04",
+      "inactive": true,
+      "deactivatedDate": "2026-12-20"
+    },
+    {
+      "text": "Gratitude is the healthiest of all human emotions.",
+      "author": "Zig Ziglar",
+      "date": "2026-12-04",
+      "inactive": true,
+      "deactivatedDate": "2026-12-20"
+    },
+    {
+      "text": "Spread love everywhere you go. Let no one ever come to you without leaving happier.",
+      "author": "Mother Teresa",
+      "date": "2026-12-04",
+      "inactive": true,
+      "deactivatedDate": "2026-12-20"
+    },
+    {
+      "text": "The best way out is always through.",
+      "author": "Robert Frost",
+      "date": "2026-12-04",
+      "inactive": true,
+      "deactivatedDate": "2026-12-20"
+    },
+    {
+      "text": "The privilege of a lifetime is being who you are.",
+      "author": "Joseph Campbell",
+      "date": "2026-12-03",
+      "inactive": true,
+      "deactivatedDate": "2026-12-20"
     }
   ],
-  "lastRotation": "2026-12-19",
+  "lastRotation": "2026-12-20",
   "totalQuotes": 356,
   "activeQuotes": 81,
   "inactiveQuotes": 275
