@@ -1,6 +1,36 @@
 {
   "quotes": [
     {
+      "text": "In the end, it's not the years in your life that count. It's the life in your years.",
+      "author": "Abraham Lincoln",
+      "date": "2026-12-23",
+      "inactive": false
+    },
+    {
+      "text": "The beginning is the most important part of the work.",
+      "author": "Plato",
+      "date": "2026-12-23",
+      "inactive": false
+    },
+    {
+      "text": "Rock bottom became the solid foundation on which I rebuilt my life.",
+      "author": "J.K. Rowling",
+      "date": "2026-12-23",
+      "inactive": false
+    },
+    {
+      "text": "Fantasy is hardly an escape from reality. It's a way of understanding it.",
+      "author": "Lloyd Alexander",
+      "date": "2026-12-23",
+      "inactive": false
+    },
+    {
+      "text": "Faith is taking the first step even when you don't see the whole staircase.",
+      "author": "Martin Luther King Jr.",
+      "date": "2026-12-23",
+      "inactive": false
+    },
+    {
       "text": "A pleasure is not full grown until it is remembered.",
       "author": "C.S. Lewis",
       "date": "2026-12-22",
@@ -464,37 +494,6 @@
       "inactive": false
     },
     {
-      "text": "I feel that there is nothing more truly artistic than to love people.",
-      "author": "Vincent Van Gogh",
-      "date": "2026-12-07",
-      "inactive": false
-    },
-    {
-      "text": "Not all those who wander are lost.",
-      "author": "J.R.R. Tolkien",
-      "date": "2026-12-07",
-      "inactive": false
-    },
-    {
-      "text": "Press your lips together, and don’t be in a hurry to answer.",
-      "author": "The Talmud: Avodah Zarah 35 a",
-      "date": "2026-12-07",
-      "inactive": false,
-      "communitySubmission": true
-    },
-    {
-      "text": "Very little is needed to make a happy life; it is all within yourself, in your way of thinking.",
-      "author": "Marcus Aurelius",
-      "date": "2026-12-07",
-      "inactive": false
-    },
-    {
-      "text": "You have power over your mind - not outside events. Realize this, and you will find strength.",
-      "author": "Marcus Aurelius",
-      "date": "2026-12-06",
-      "inactive": false
-    },
-    {
       "text": "To be happy takes daily practice and daily gratitude.",
       "author": "Anonymous Reader",
       "date": "2026-04-17",
@@ -640,13 +639,6 @@
       "deactivatedDate": "2026-08-06"
     },
     {
-      "text": "The beginning is the most important part of the work.",
-      "author": "Plato",
-      "date": "2026-07-25",
-      "inactive": true,
-      "deactivatedDate": "2026-08-10"
-    },
-    {
       "text": "Just Let Go!",
       "author": "Anonymous Reader",
       "date": "2026-07-27",
@@ -761,13 +753,6 @@
       "deactivatedDate": "2026-09-09"
     },
     {
-      "text": "Rock bottom became the solid foundation on which I rebuilt my life.",
-      "author": "J.K. Rowling",
-      "date": "2026-08-24",
-      "inactive": true,
-      "deactivatedDate": "2026-09-10"
-    },
-    {
       "text": "An investment in knowledge pays the best interest.",
       "author": "Benjamin Franklin",
       "date": "2026-08-26",
@@ -808,13 +793,6 @@
       "date": "2026-08-28",
       "inactive": true,
       "deactivatedDate": "2026-09-14"
-    },
-    {
-      "text": "In the end, it's not the years in your life that count. It's the life in your years.",
-      "author": "Abraham Lincoln",
-      "date": "2026-08-29",
-      "inactive": true,
-      "deactivatedDate": "2026-09-15"
     },
     {
       "text": "With the new day comes new strength and new thoughts.",
@@ -1120,13 +1098,6 @@
       "deactivatedDate": "2026-10-20"
     },
     {
-      "text": "Faith is taking the first step even when you don't see the whole staircase.",
-      "author": "Martin Luther King Jr.",
-      "date": "2026-10-05",
-      "inactive": true,
-      "deactivatedDate": "2026-10-21"
-    },
-    {
       "text": "Energy and persistence conquer all things.",
       "author": "Benjamin Franklin",
       "date": "2026-10-05",
@@ -1146,13 +1117,6 @@
       "date": "2026-10-07",
       "inactive": true,
       "deactivatedDate": "2026-10-23"
-    },
-    {
-      "text": "Fantasy is hardly an escape from reality. It's a way of understanding it.",
-      "author": "Lloyd Alexander",
-      "date": "2026-10-08",
-      "inactive": true,
-      "deactivatedDate": "2026-10-24"
     },
     {
       "text": "No matter what anyone says or does, my task is to be good.",
@@ -2446,9 +2410,45 @@
       "date": "2026-12-05",
       "inactive": true,
       "deactivatedDate": "2026-12-22"
+    },
+    {
+      "text": "I feel that there is nothing more truly artistic than to love people.",
+      "author": "Vincent Van Gogh",
+      "date": "2026-12-07",
+      "inactive": true,
+      "deactivatedDate": "2026-12-23"
+    },
+    {
+      "text": "Not all those who wander are lost.",
+      "author": "J.R.R. Tolkien",
+      "date": "2026-12-07",
+      "inactive": true,
+      "deactivatedDate": "2026-12-23"
+    },
+    {
+      "text": "Press your lips together, and don’t be in a hurry to answer.",
+      "author": "The Talmud: Avodah Zarah 35 a",
+      "date": "2026-12-07",
+      "inactive": true,
+      "communitySubmission": true,
+      "deactivatedDate": "2026-12-23"
+    },
+    {
+      "text": "Very little is needed to make a happy life; it is all within yourself, in your way of thinking.",
+      "author": "Marcus Aurelius",
+      "date": "2026-12-07",
+      "inactive": true,
+      "deactivatedDate": "2026-12-23"
+    },
+    {
+      "text": "You have power over your mind - not outside events. Realize this, and you will find strength.",
+      "author": "Marcus Aurelius",
+      "date": "2026-12-06",
+      "inactive": true,
+      "deactivatedDate": "2026-12-23"
     }
   ],
-  "lastRotation": "2026-12-22",
+  "lastRotation": "2026-12-23",
   "totalQuotes": 356,
   "activeQuotes": 81,
   "inactiveQuotes": 275
