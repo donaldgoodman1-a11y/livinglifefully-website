@@ -1,6 +1,36 @@
 {
   "quotes": [
     {
+      "text": "Do not go where the path may lead, go instead where there is no path and leave a trail.",
+      "author": "Ralph Waldo Emerson",
+      "date": "2026-12-24",
+      "inactive": false
+    },
+    {
+      "text": "Draw a crazy picture, Write a nutty poem, Sing a mumble-gumble song, Whistle through your comb.",
+      "author": "Shel Silverstein",
+      "date": "2026-12-24",
+      "inactive": false
+    },
+    {
+      "text": "They that wait upon the Lord shall renew their strength; they shall mount up with wings as eagles.",
+      "author": "Isaiah",
+      "date": "2026-12-24",
+      "inactive": false
+    },
+    {
+      "text": "I wish it need not have happened in my time, said Frodo. So do I, said Gandalf, and so do all who live to see such times. But that is not for them to decide. All we have to decide is what to do with the time that is given us.",
+      "author": "J.R.R. Tolkien",
+      "date": "2026-12-24",
+      "inactive": false
+    },
+    {
+      "text": "We can ignore reality, but we cannot ignore the consequences of ignoring reality.",
+      "author": "Ayn Rand",
+      "date": "2026-12-24",
+      "inactive": false
+    },
+    {
       "text": "In the end, it's not the years in your life that count. It's the life in your years.",
       "author": "Abraham Lincoln",
       "date": "2026-12-23",
@@ -464,36 +494,6 @@
       "inactive": false
     },
     {
-      "text": "Tell me and I forget. Teach me and I remember. Involve me and I learn.",
-      "author": "Benjamin Franklin",
-      "date": "2026-12-08",
-      "inactive": false
-    },
-    {
-      "text": "A single sunbeam is enough to drive away many shadows.",
-      "author": "St. Francis of Assisi",
-      "date": "2026-12-08",
-      "inactive": false
-    },
-    {
-      "text": "Lift where you stand.",
-      "author": "Dieter F. Uchtdorf",
-      "date": "2026-12-08",
-      "inactive": false
-    },
-    {
-      "text": "What we insistently desire, over time, is what we will eventually become.",
-      "author": "Neal A. Maxwell",
-      "date": "2026-12-08",
-      "inactive": false
-    },
-    {
-      "text": "let GO",
-      "author": "Anonymous Reader",
-      "date": "2026-12-07",
-      "inactive": false
-    },
-    {
       "text": "To be happy takes daily practice and daily gratitude.",
       "author": "Anonymous Reader",
       "date": "2026-04-17",
@@ -706,13 +706,6 @@
       "text": "To love at all is to be vulnerable.",
       "author": "C.S. Lewis",
       "date": "2026-08-15",
-      "inactive": true,
-      "deactivatedDate": "2026-08-30"
-    },
-    {
-      "text": "I wish it need not have happened in my time, said Frodo. So do I, said Gandalf, and so do all who live to see such times. But that is not for them to decide. All we have to decide is what to do with the time that is given us.",
-      "author": "J.R.R. Tolkien",
-      "date": "2026-08-14",
       "inactive": true,
       "deactivatedDate": "2026-08-30"
     },
@@ -1072,13 +1065,6 @@
     {
       "text": "Courage starts with showing up and letting ourselves be seen.",
       "author": "Brené Brown",
-      "date": "2026-10-03",
-      "inactive": true,
-      "deactivatedDate": "2026-10-19"
-    },
-    {
-      "text": "We can ignore reality, but we cannot ignore the consequences of ignoring reality.",
-      "author": "Ayn Rand",
       "date": "2026-10-03",
       "inactive": true,
       "deactivatedDate": "2026-10-19"
@@ -1657,13 +1643,6 @@
       "deactivatedDate": "2026-11-27"
     },
     {
-      "text": "They that wait upon the Lord shall renew their strength; they shall mount up with wings as eagles.",
-      "author": "Isaiah",
-      "date": "2026-11-12",
-      "inactive": true,
-      "deactivatedDate": "2026-11-28"
-    },
-    {
       "text": "Never wound a snake; kill it.",
       "author": "Harriet Tubman",
       "date": "2026-11-12",
@@ -1919,13 +1898,6 @@
     {
       "text": "A small act is worth a million thoughts.",
       "author": "Ai Weiwei",
-      "date": "2026-11-22",
-      "inactive": true,
-      "deactivatedDate": "2026-12-08"
-    },
-    {
-      "text": "Do not go where the path may lead, go instead where there is no path and leave a trail.",
-      "author": "Ralph Waldo Emerson",
       "date": "2026-11-22",
       "inactive": true,
       "deactivatedDate": "2026-12-08"
@@ -2285,13 +2257,6 @@
       "deactivatedDate": "2026-12-19"
     },
     {
-      "text": "Draw a crazy picture, Write a nutty poem, Sing a mumble-gumble song, Whistle through your comb.",
-      "author": "Shel Silverstein",
-      "date": "2026-12-03",
-      "inactive": true,
-      "deactivatedDate": "2026-12-19"
-    },
-    {
       "text": "Experience is what you get when you didn't get what you wanted.",
       "author": "Randy Pausch",
       "date": "2026-12-03",
@@ -2446,9 +2411,44 @@
       "date": "2026-12-06",
       "inactive": true,
       "deactivatedDate": "2026-12-23"
+    },
+    {
+      "text": "Tell me and I forget. Teach me and I remember. Involve me and I learn.",
+      "author": "Benjamin Franklin",
+      "date": "2026-12-08",
+      "inactive": true,
+      "deactivatedDate": "2026-12-24"
+    },
+    {
+      "text": "A single sunbeam is enough to drive away many shadows.",
+      "author": "St. Francis of Assisi",
+      "date": "2026-12-08",
+      "inactive": true,
+      "deactivatedDate": "2026-12-24"
+    },
+    {
+      "text": "Lift where you stand.",
+      "author": "Dieter F. Uchtdorf",
+      "date": "2026-12-08",
+      "inactive": true,
+      "deactivatedDate": "2026-12-24"
+    },
+    {
+      "text": "What we insistently desire, over time, is what we will eventually become.",
+      "author": "Neal A. Maxwell",
+      "date": "2026-12-08",
+      "inactive": true,
+      "deactivatedDate": "2026-12-24"
+    },
+    {
+      "text": "let GO",
+      "author": "Anonymous Reader",
+      "date": "2026-12-07",
+      "inactive": true,
+      "deactivatedDate": "2026-12-24"
     }
   ],
-  "lastRotation": "2026-12-23",
+  "lastRotation": "2026-12-24",
   "totalQuotes": 356,
   "activeQuotes": 81,
   "inactiveQuotes": 275
