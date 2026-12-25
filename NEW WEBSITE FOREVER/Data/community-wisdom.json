@@ -1,6 +1,36 @@
 {
   "quotes": [
     {
+      "text": "Dwell on the beauty of life. Watch the stars, and see yourself running with them.",
+      "author": "Marcus Aurelius",
+      "date": "2026-12-25",
+      "inactive": false
+    },
+    {
+      "text": "Hardships often prepare ordinary people for an extraordinary destiny.",
+      "author": "C.S. Lewis",
+      "date": "2026-12-25",
+      "inactive": false
+    },
+    {
+      "text": "I'm a success today because I had a friend who believed in me and I didn't have the heart to let him down.",
+      "author": "Abraham Lincoln",
+      "date": "2026-12-25",
+      "inactive": false
+    },
+    {
+      "text": "Friendship is born at that moment when one person says to another: What! You too? I thought I was the only one.",
+      "author": "C.S. Lewis",
+      "date": "2026-12-25",
+      "inactive": false
+    },
+    {
+      "text": "Tell me to what you pay attention and I will tell you who you are.",
+      "author": "José Ortega y Gasset",
+      "date": "2026-12-25",
+      "inactive": false
+    },
+    {
       "text": "Do not go where the path may lead, go instead where there is no path and leave a trail.",
       "author": "Ralph Waldo Emerson",
       "date": "2026-12-24",
@@ -464,36 +494,6 @@
       "inactive": false
     },
     {
-      "text": "Even miracles take a little time.",
-      "author": "Fairy Godmother, Cinderella",
-      "date": "2026-12-09",
-      "inactive": false
-    },
-    {
-      "text": "We must be willing to let go of the life we planned so as to have the life that is waiting for us.",
-      "author": "Joseph Campbell",
-      "date": "2026-12-09",
-      "inactive": false
-    },
-    {
-      "text": "Don't you quit. You keep walking. You keep trying. There is help and happiness ahead.",
-      "author": "Jeffrey R. Holland",
-      "date": "2026-12-09",
-      "inactive": false
-    },
-    {
-      "text": "Isn't it funny how day by day nothing changes, but when you look back, everything is different.",
-      "author": "C.S. Lewis",
-      "date": "2026-12-09",
-      "inactive": false
-    },
-    {
-      "text": "You're off to great places! Today is your day! Your mountain is waiting, so get on your way!",
-      "author": "Dr. Seuss",
-      "date": "2026-12-08",
-      "inactive": false
-    },
-    {
       "text": "To be happy takes daily practice and daily gratitude.",
       "author": "Anonymous Reader",
       "date": "2026-04-17",
@@ -618,13 +618,6 @@
       "deactivatedDate": "2026-08-02"
     },
     {
-      "text": "Tell me to what you pay attention and I will tell you who you are.",
-      "author": "José Ortega y Gasset",
-      "date": "2026-07-17",
-      "inactive": true,
-      "deactivatedDate": "2026-08-02"
-    },
-    {
       "text": "Be the change that you wish to see in the world.",
       "author": "Mahatma Gandhi",
       "date": "2026-07-20",
@@ -644,13 +637,6 @@
       "date": "2026-07-27",
       "inactive": true,
       "communitySubmission": true,
-      "deactivatedDate": "2026-08-11"
-    },
-    {
-      "text": "Hardships often prepare ordinary people for an extraordinary destiny.",
-      "author": "C.S. Lewis",
-      "date": "2026-07-26",
-      "inactive": true,
       "deactivatedDate": "2026-08-11"
     },
     {
@@ -934,13 +920,6 @@
       "date": "2026-09-16",
       "inactive": true,
       "deactivatedDate": "2026-10-03"
-    },
-    {
-      "text": "Dwell on the beauty of life. Watch the stars, and see yourself running with them.",
-      "author": "Marcus Aurelius",
-      "date": "2026-09-18",
-      "inactive": true,
-      "deactivatedDate": "2026-10-04"
     },
     {
       "text": "Your work is to discover your work and then with all your heart to give yourself to it.",
@@ -1762,13 +1741,6 @@
       "deactivatedDate": "2026-12-02"
     },
     {
-      "text": "Friendship is born at that moment when one person says to another: What! You too? I thought I was the only one.",
-      "author": "C.S. Lewis",
-      "date": "2026-11-16",
-      "inactive": true,
-      "deactivatedDate": "2026-12-02"
-    },
-    {
       "text": "Let us not pray to be sheltered from dangers but to be fearless when facing them.",
       "author": "Rabindranath Tagore",
       "date": "2026-11-16",
@@ -2018,13 +1990,6 @@
     {
       "text": "You can't stay in your corner of the Forest waiting for others to come to you. You have to go to them sometimes.",
       "author": "A.A. Milne",
-      "date": "2026-11-26",
-      "inactive": true,
-      "deactivatedDate": "2026-12-12"
-    },
-    {
-      "text": "I'm a success today because I had a friend who believed in me and I didn't have the heart to let him down.",
-      "author": "Abraham Lincoln",
       "date": "2026-11-26",
       "inactive": true,
       "deactivatedDate": "2026-12-12"
@@ -2446,9 +2411,44 @@
       "date": "2026-12-07",
       "inactive": true,
       "deactivatedDate": "2026-12-24"
+    },
+    {
+      "text": "Even miracles take a little time.",
+      "author": "Fairy Godmother, Cinderella",
+      "date": "2026-12-09",
+      "inactive": true,
+      "deactivatedDate": "2026-12-25"
+    },
+    {
+      "text": "We must be willing to let go of the life we planned so as to have the life that is waiting for us.",
+      "author": "Joseph Campbell",
+      "date": "2026-12-09",
+      "inactive": true,
+      "deactivatedDate": "2026-12-25"
+    },
+    {
+      "text": "Don't you quit. You keep walking. You keep trying. There is help and happiness ahead.",
+      "author": "Jeffrey R. Holland",
+      "date": "2026-12-09",
+      "inactive": true,
+      "deactivatedDate": "2026-12-25"
+    },
+    {
+      "text": "Isn't it funny how day by day nothing changes, but when you look back, everything is different.",
+      "author": "C.S. Lewis",
+      "date": "2026-12-09",
+      "inactive": true,
+      "deactivatedDate": "2026-12-25"
+    },
+    {
+      "text": "You're off to great places! Today is your day! Your mountain is waiting, so get on your way!",
+      "author": "Dr. Seuss",
+      "date": "2026-12-08",
+      "inactive": true,
+      "deactivatedDate": "2026-12-25"
     }
   ],
-  "lastRotation": "2026-12-24",
+  "lastRotation": "2026-12-25",
   "totalQuotes": 356,
   "activeQuotes": 81,
   "inactiveQuotes": 275
