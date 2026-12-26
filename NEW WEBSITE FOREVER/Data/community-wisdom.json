@@ -1,6 +1,36 @@
 {
   "quotes": [
     {
+      "text": "However late you think you are, however many chances you think you have missed, you have not traveled beyond the reach of divine love.",
+      "author": "Jeffrey R. Holland",
+      "date": "2026-12-26",
+      "inactive": false
+    },
+    {
+      "text": "Even miracles take a little time.",
+      "author": "Fairy Godmother, Cinderella",
+      "date": "2026-12-26",
+      "inactive": false
+    },
+    {
+      "text": "Intelligence plus character—that is the goal of true education.",
+      "author": "Martin Luther King Jr.",
+      "date": "2026-12-26",
+      "inactive": false
+    },
+    {
+      "text": "The future belongs to those who believe in the beauty of their dreams.",
+      "author": "Eleanor Roosevelt",
+      "date": "2026-12-26",
+      "inactive": false
+    },
+    {
+      "text": "There is no innovation and creativity without failure. Period.",
+      "author": "Brené Brown",
+      "date": "2026-12-26",
+      "inactive": false
+    },
+    {
       "text": "Dwell on the beauty of life. Watch the stars, and see yourself running with them.",
       "author": "Marcus Aurelius",
       "date": "2026-12-25",
@@ -464,36 +494,6 @@
       "inactive": false
     },
     {
-      "text": "Happiness depends upon ourselves.",
-      "author": "Aristotle",
-      "date": "2026-12-10",
-      "inactive": false
-    },
-    {
-      "text": "Wise men speak because they have something to say; fools because they have to say something.",
-      "author": "Plato",
-      "date": "2026-12-10",
-      "inactive": false
-    },
-    {
-      "text": "Waste no more time arguing about what a good man should be. Be one.",
-      "author": "Marcus Aurelius",
-      "date": "2026-12-10",
-      "inactive": false
-    },
-    {
-      "text": "The meeting of two personalities is like the contact of two chemical substances: if there is any reaction, both are transformed.",
-      "author": "Carl Jung",
-      "date": "2026-12-10",
-      "inactive": false
-    },
-    {
-      "text": "You don't have to be great to start, but you have to start to be great.",
-      "author": "Zig Ziglar",
-      "date": "2026-12-09",
-      "inactive": false
-    },
-    {
       "text": "To be happy takes daily practice and daily gratitude.",
       "author": "Anonymous Reader",
       "date": "2026-04-17",
@@ -779,13 +779,6 @@
       "date": "2026-08-29",
       "inactive": true,
       "deactivatedDate": "2026-09-15"
-    },
-    {
-      "text": "The future belongs to those who believe in the beauty of their dreams.",
-      "author": "Eleanor Roosevelt",
-      "date": "2026-08-30",
-      "inactive": true,
-      "deactivatedDate": "2026-09-16"
     },
     {
       "text": "In a gentle way, you can shake the world.",
@@ -1460,13 +1453,6 @@
       "deactivatedDate": "2026-11-19"
     },
     {
-      "text": "However late you think you are, however many chances you think you have missed, you have not traveled beyond the reach of divine love.",
-      "author": "Jeffrey R. Holland",
-      "date": "2026-11-03",
-      "inactive": true,
-      "deactivatedDate": "2026-11-19"
-    },
-    {
       "text": "It takes a great deal of bravery to stand up to our enemies, but just as much to stand up to our friends.",
       "author": "J.K. Rowling",
       "date": "2026-11-03",
@@ -1776,13 +1762,6 @@
       "deactivatedDate": "2026-12-03"
     },
     {
-      "text": "There is no innovation and creativity without failure. Period.",
-      "author": "Brené Brown",
-      "date": "2026-11-17",
-      "inactive": true,
-      "deactivatedDate": "2026-12-03"
-    },
-    {
       "text": "The only impossible journey is the one you never begin.",
       "author": "Tony Robbins",
       "date": "2026-11-18",
@@ -1836,13 +1815,6 @@
       "text": "Education is the most powerful weapon which you can use to change the world.",
       "author": "Nelson Mandela",
       "date": "2026-11-19",
-      "inactive": true,
-      "deactivatedDate": "2026-12-05"
-    },
-    {
-      "text": "Intelligence plus character—that is the goal of true education.",
-      "author": "Martin Luther King Jr.",
-      "date": "2026-11-18",
       "inactive": true,
       "deactivatedDate": "2026-12-05"
     },
@@ -2413,13 +2385,6 @@
       "deactivatedDate": "2026-12-24"
     },
     {
-      "text": "Even miracles take a little time.",
-      "author": "Fairy Godmother, Cinderella",
-      "date": "2026-12-09",
-      "inactive": true,
-      "deactivatedDate": "2026-12-25"
-    },
-    {
       "text": "We must be willing to let go of the life we planned so as to have the life that is waiting for us.",
       "author": "Joseph Campbell",
       "date": "2026-12-09",
@@ -2446,9 +2411,44 @@
       "date": "2026-12-08",
       "inactive": true,
       "deactivatedDate": "2026-12-25"
+    },
+    {
+      "text": "Happiness depends upon ourselves.",
+      "author": "Aristotle",
+      "date": "2026-12-10",
+      "inactive": true,
+      "deactivatedDate": "2026-12-26"
+    },
+    {
+      "text": "Wise men speak because they have something to say; fools because they have to say something.",
+      "author": "Plato",
+      "date": "2026-12-10",
+      "inactive": true,
+      "deactivatedDate": "2026-12-26"
+    },
+    {
+      "text": "Waste no more time arguing about what a good man should be. Be one.",
+      "author": "Marcus Aurelius",
+      "date": "2026-12-10",
+      "inactive": true,
+      "deactivatedDate": "2026-12-26"
+    },
+    {
+      "text": "The meeting of two personalities is like the contact of two chemical substances: if there is any reaction, both are transformed.",
+      "author": "Carl Jung",
+      "date": "2026-12-10",
+      "inactive": true,
+      "deactivatedDate": "2026-12-26"
+    },
+    {
+      "text": "You don't have to be great to start, but you have to start to be great.",
+      "author": "Zig Ziglar",
+      "date": "2026-12-09",
+      "inactive": true,
+      "deactivatedDate": "2026-12-26"
     }
   ],
-  "lastRotation": "2026-12-25",
+  "lastRotation": "2026-12-26",
   "totalQuotes": 356,
   "activeQuotes": 81,
   "inactiveQuotes": 275
